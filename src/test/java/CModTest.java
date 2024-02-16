@@ -80,6 +80,8 @@ public class CModTest {
 
     static ArrayList<Long> prismSize=new ArrayList<Long>();
 
+    static ArrayList<Long> combinedSize=new ArrayList<Long>();
+
     static ArrayList<Long> botOWLApiTmp=new ArrayList<Long>();
     static ArrayList<Long> starOWLApiTmp=new ArrayList<Long>();
     static ArrayList<Long> condBotOWLApiTmp=new ArrayList<Long>();
@@ -87,6 +89,7 @@ public class CModTest {
 
     static ArrayList<Long> prismTmp=new ArrayList<Long>();
 
+    static ArrayList<Long> combinedTmp=new ArrayList<Long>();
     private static final boolean INCLUDED=true;
     static OWLOntology root_ontology;
     static String root_ontology_iri;
@@ -320,12 +323,25 @@ public class CModTest {
             reloadOntology();
             t = System.currentTimeMillis();
             //System.out.println("# MODEL_INSEPARABILITY");
-            condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, normalisedOntology, ModuleType.STAR);
-            prisMextractor1 = new PrisM(manager.createOntology(condLocalityExtractor.extract(signature)), InseparabilityRelation.MODEL_INSEPARABILITY, nThreads);
+
+            //first version
+            //condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, normalisedOntology, ModuleType.STAR);
+            //OWLOntology o1=manager.createOntology(condLocalityExtractor.extract(signature));
+            //prisMextractor1 = new PrisM(o1, InseparabilityRelation.MODEL_INSEPARABILITY, nThreads);
+
+            //second version
+            condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.STAR);
+            Set<OWLAxiom> normlalizedExtrAxioms=getNormalisedAxioms(manager.createOntology(condLocalityExtractor.extract(signature)));
+            OWLOntology o1=manager.createOntology(normlalizedExtrAxioms);
+            prisMextractor1 = new PrisM(o1, InseparabilityRelation.MODEL_INSEPARABILITY, nThreads);
+
             size = prisMextractor1.extract(signature).size();
             prisMextractor1.finishDisposal();
             tmp = (System.currentTimeMillis() - t);
             s = s + size + " \t " + tmp + " \t ";
+
+            combinedSize.add(size);
+            combinedTmp.add(tmp);
 
 
 
@@ -459,6 +475,8 @@ public class CModTest {
         condStarOWLApiTmp.clear();
         prismSize.clear();
         prismTmp.clear();
+        combinedSize.clear();
+        combinedTmp.clear();
         signatureSize.clear();
         numberOfClassesInSignature.clear();
         numberOfPropertiesInSignature.clear();
@@ -705,19 +723,22 @@ public class CModTest {
         long prismSizeLength= (long) prismSize.size();
         long prismTmpLength= (long) prismTmp.size();
 
+        long combinedSizeLength= (long) combinedSize.size();
+        long combinedTmpLength= (long) combinedTmp.size();
+
 
 
         double botSizeAverage, botTmpAverage, starSizeAverage, starTmpAverage,
                 condBotSizeAverage, condBotTmpAverage, condStarSizeAverage, condStarTmpAverage,
-                prismSizeAverage,prismTmpAverage;
+                prismSizeAverage,prismTmpAverage, combinedSizeAverage, combinedTmpAverage;
 
         double botSizeSD, botTmpSD, starSizeSD, starTmpSD,
                 condBotSizeSD, condBotTmpSD, condStarSizeSD, condStarTmpSD,
-                prismSizeSD,prismTmpSD;
+                prismSizeSD,prismTmpSD, combinedSizeSD, combinedTmpSD;
 
         long botSizeMedian, botTmpMedian, starSizeMedian, starTmpMedian,
                 condBotSizeMedian, condBotTmpMedian, condStarSizeMedian, condStarTmpMedian,
-                prismSizeMedian, prismTmpMedian;
+                prismSizeMedian, prismTmpMedian,  combinedSizeMedian, combinedTmpMedian;
 
         int totNumClasses=numberOfClassesInSignature.stream().mapToInt(Integer::intValue).sum();
         int totNumProperties=numberOfPropertiesInSignature.stream().mapToInt(Integer::intValue).sum();
@@ -739,9 +760,11 @@ public class CModTest {
         Collections.sort(condStarOWLApiTmp);
         Collections.sort(prismSize);
         Collections.sort(prismTmp);
+        Collections.sort(combinedSize);
+        Collections.sort(combinedTmp);
 
 
-        //Compute average and SD for the variable Size
+        //Compute average, SD adn median for the variable Size
 
         long botSizeAcc=0;
         for(int i=0;i<botSizeLength ;i++)
@@ -808,6 +831,23 @@ public class CModTest {
             prismSizeMedian = prismSize.get((int) prismSizeLength / 2);
         }
 
+        combinedSizeAverage = 0;
+        combinedSizeSD = 0;
+        combinedSizeMedian = 0;
+
+        if(combinedSizeLength > 0) {
+            long combinedSizeAcc = 0;
+            for (int i = 0; i < combinedSizeLength; i++)
+                combinedSizeAcc += combinedSize.get(i);
+            combinedSizeAverage = ((double) combinedSizeAcc) / combinedSizeLength;
+
+            double quadCombinedSizeAcc = 0;
+            for (int i = 0; i < combinedSizeLength; i++)
+                quadCombinedSizeAcc += Math.pow(combinedSize.get(i) - combinedSizeAverage, 2);
+            combinedSizeSD = Math.sqrt(quadCombinedSizeAcc / (combinedSizeLength - 1));
+
+            combinedSizeMedian = combinedSize.get((int) combinedSizeLength / 2);
+        }
 
 
         //Compute average and SD for the variable Tmp
@@ -884,6 +924,24 @@ public class CModTest {
             prismTmpMedian = prismTmp.get((int) prismTmpLength / 2);
         }
 
+        combinedTmpAverage = 0;
+        combinedTmpSD = 0;
+        combinedTmpMedian = 0;
+
+        if(combinedTmpLength > 0) {
+            long combinedTmpAcc = 0;
+            for (int i = 0; i < combinedTmpLength; i++)
+                combinedTmpAcc += combinedTmp.get(i);
+            combinedTmpAverage = ((double) combinedTmpAcc) / combinedTmpLength;
+
+            double quadCombinedTmpAcc = 0;
+            for (int i = 0; i < combinedTmpLength; i++)
+                quadCombinedTmpAcc += Math.pow(combinedTmp.get(i) - combinedTmpAverage, 2);
+            combinedTmpSD = Math.sqrt(quadCombinedTmpAcc / (combinedTmpLength - 1));
+
+            combinedTmpMedian = combinedTmp.get((int) combinedTmpLength / 2);
+        }
+
         //print statistics
 
         System.out.println("\n"+"STATISTICS of "+root_ontology_iri+"\n");
@@ -900,13 +958,19 @@ public class CModTest {
         System.out.println("STAR SIZE: "+starSizeAverage+"+/-"+starSizeSD+" "+starSizeMedian);
         System.out.println("CBOT SIZE: "+condBotSizeAverage+"+/-"+condBotSizeSD+" "+condBotSizeMedian);
         System.out.println("CSTAR SIZE: "+condStarSizeAverage+"+/-"+condStarSizeSD+" "+condStarSizeMedian);
-        System.out.println("PRISM SIZE: "+prismSizeAverage+"+/-"+prismSizeSD+" "+prismSizeMedian);
+        if(prismOption==PrismOption.WITH_PRISM) {
+            System.out.println("PRISM SIZE: " + prismSizeAverage + "+/-" + prismSizeSD + " " + prismSizeMedian);
+            System.out.println("PRISM SIZE: " + combinedSizeAverage + "+/-" + combinedSizeSD + " " + combinedSizeMedian);
+        }
         System.out.println("\n");
         System.out.println("BOT TMP: "+botTmpAverage+"+/-"+botTmpSD+" "+botTmpMedian);
         System.out.println("STAR TMP: "+starTmpAverage+"+/-"+starTmpSD+" "+starTmpMedian);
         System.out.println("CBOT TMP: "+condBotTmpAverage+"+/-"+condBotTmpSD+" "+condBotTmpMedian);
         System.out.println("CSTAR TMP: "+condStarTmpAverage+"+/-"+condStarTmpSD+" "+condStarTmpMedian);
-        System.out.println("PRISM TMP: "+prismTmpAverage+"+/-"+prismTmpSD+" "+prismTmpMedian);
+        if(prismOption==PrismOption.WITH_PRISM) {
+            System.out.println("PRISM TMP: " + prismTmpAverage + "+/-" + prismTmpSD + " " + prismTmpMedian);
+            System.out.println("PRISM TMP: " + combinedTmpAverage + "+/-" + combinedTmpSD + " " + combinedTmpMedian);
+        }
         System.out.println("\n");
     }
 
