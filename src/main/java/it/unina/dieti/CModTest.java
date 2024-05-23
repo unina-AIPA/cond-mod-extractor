@@ -1,9 +1,14 @@
+package it.unina.dieti;
 
-import com.sun.istack.internal.NotNull;
+//import com.sun.istack.internal.NotNull;
+import org.jetbrains.annotations.NotNull;
+
 import org.junit.AfterClass;
 import org.junit.Before;
 import org.semanticweb.owlapi.apibinding.OWLManager;
 import org.semanticweb.owlapi.model.*;
+import org.semanticweb.owlapi.io.OWLFunctionalSyntaxOntologyFormat;
+import sun.misc.GC;
 import uk.ac.manchester.cs.owlapi.modularity.ModuleType;
 import uk.ac.manchester.cs.owlapi.modularity.SyntacticLocalityModuleExtractor;
 //import org.semanticweb.owlapi.model.parameters.Imports;
@@ -118,13 +123,15 @@ public class CModTest {
 
 
 
-    static enum TestCase {BIOPORTAL, DOLCE}
+    static enum TestCase {BIOPORTAL, DOLCE, DOLCE_NO_ABOX}
 
     static enum PrismOption{WITH_PRISM,WITHOUT_PRISM}
 
     static enum SignatureType {GENUINE, RANDOM}
 
     static TestCase ontype;
+
+    static int ontology_index;
 
     static SignatureType sigtype;
 
@@ -134,11 +141,19 @@ public class CModTest {
 
 
 
-    public static void main(String[] args) throws FileNotFoundException  {
+    public static void oldMain(String[] args) throws FileNotFoundException, NumberFormatException, OWLOntologyCreationException, OWLOntologyStorageException  {
 
-        if (args.length != 3) System.exit(0);
+        if (args.length != 4) System.exit(0);
 
         ontype = (args[0].equals("BIOPORTAL")) ? TestCase.BIOPORTAL : TestCase.DOLCE;
+
+        if (args[0].equals("BIOPORTAL")) {
+            ontype = TestCase.BIOPORTAL;
+        } else if (args[0].equals("DOLCE")) {
+            ontype = TestCase.DOLCE;
+        } else {
+            ontype = TestCase.DOLCE_NO_ABOX;
+        }
 
         sigtype= (args[1].equals("GENUINE"))? SignatureType.GENUINE : SignatureType.RANDOM;
 
@@ -148,18 +163,32 @@ public class CModTest {
 
         System.out.println("Test folder: "+folder);
 
-        ontologies = selectOntologies(folder, ontype);
+        ontology_index = Integer.parseInt(args[3]);
+
+        ontologies = selectOntologies(folder, ontype, ontology_index);
 
         //Set the output File
+        String outputFileName;
+        if(ontype == TestCase.BIOPORTAL) {
+            outputFileName = args[0] + "_" + args[1] + "_" + "SignatureOutput.txt";
+        } else {
+            String prismValue;
+            if(prismOption == PrismOption.WITH_PRISM) {
+                prismValue = "WITH_PRISM";
+            } else {
+                prismValue = "WITHOUT_PRISM";
+            }
+            outputFileName = args[0] + "_" + args[1] + "_" + prismValue + "_" + "SignatureOutput.txt";
+        }
 
-        System.out.println("Output file: "+args[0]+"_"+args[1]+"_"+"SignatureOutput.txt");
+        System.out.println("Output file: "+outputFileName);
 
         PrintStream console = System.out;
 
-        File file = new File(args[0]+"_"+args[1]+"_"+"SignatureOutput.txt");
+        File file = new File(outputFileName);
         FileOutputStream fos;
         try {
-            fos = new FileOutputStream(file);
+            fos = new FileOutputStream(file, true);
         } catch (FileNotFoundException e) {
             throw new RuntimeException(e);
         }
@@ -181,15 +210,12 @@ public class CModTest {
             }
 
             unloadOntology();
-
         }
 
         System.setOut(console);
 
         System.exit(0);
     }
-
-
 
     public void run() throws JRDFStoreException, FileNotFoundException, OWLOntologyCreationException{
 
@@ -230,7 +256,7 @@ public class CModTest {
 
 
 
-        //unloadOntology();
+        unloadOntology();
     }
 
 
@@ -261,43 +287,43 @@ public class CModTest {
         Long t = System.currentTimeMillis();
 
         //System.err.println("# BOT_OWLAPI");
-        SyntacticLocalityModuleExtractor localityExtractor = new SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.BOT, 1);
-        size =(long) logicalAxioms(localityExtractor.extract(signature)).size();
-        tmp = (System.currentTimeMillis() - t);
-        s = s + size + " \t " + tmp + " \t ";
+        //SyntacticLocalityModuleExtractor localityExtractor = new SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.BOT, 1);
+        //size =(long) logicalAxioms(localityExtractor.extract(signature)).size();
+        //tmp = (System.currentTimeMillis() - t);
+        //s = s + size + " \t " + tmp + " \t ";
 
-        botOWLApiSize.add(size);
-        botOWLApiTmp.add(tmp);
-
-
-        reloadOntology();
-        t = System.currentTimeMillis();
-        //System.err.println("# STAR_OWLAPI");
-        localityExtractor = new SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.STAR, 1);
-        size = (long) logicalAxioms(localityExtractor.extract(signature)).size();
-        tmp = (System.currentTimeMillis() - t);
-        s = s + size + " \t " + tmp + " \t ";
-
-        starOWLApiSize.add(size);
-        starOWLApiTmp.add(tmp);
+        //botOWLApiSize.add(size);
+        //botOWLApiTmp.add(tmp);
 
 
-        reloadOntology();
-        t = System.currentTimeMillis();
-        //System.err.println("# COND_BOT_OWLAPI");
-        it.unina.dieti.SyntacticLocalityModuleExtractor condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.BOT);
-        size = (long) logicalAxioms(condLocalityExtractor.extract(signature)).size();
-        tmp = (System.currentTimeMillis() - t);
-        s = s + size + " \t " + tmp + " \t ";
+        //reloadOntology();
+        //t = System.currentTimeMillis();
+        ////System.err.println("# STAR_OWLAPI");
+        //localityExtractor = new SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.STAR, 1);
+        //size = (long) logicalAxioms(localityExtractor.extract(signature)).size();
+        //tmp = (System.currentTimeMillis() - t);
+        //s = s + size + " \t " + tmp + " \t ";
 
-        condBotOWLApiSize.add(size);
-        condBotOWLApiTmp.add(tmp);
+        //starOWLApiSize.add(size);
+        //starOWLApiTmp.add(tmp);
 
 
-        reloadOntology();
+        //reloadOntology();
+        //t = System.currentTimeMillis();
+        ////System.err.println("# COND_BOT_OWLAPI");
+        //it.unina.dieti.SyntacticLocalityModuleExtractor condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.BOT);
+        //size = (long) logicalAxioms(condLocalityExtractor.extract(signature)).size();
+        //tmp = (System.currentTimeMillis() - t);
+        //s = s + size + " \t " + tmp + " \t ";
+
+        //condBotOWLApiSize.add(size);
+        //condBotOWLApiTmp.add(tmp);
+
+
+        //reloadOntology();
         t = System.currentTimeMillis();
         //System.err.println("# COND_STAR_OWLAPI");
-        condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.STAR);
+        it.unina.dieti.SyntacticLocalityModuleExtractor condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.STAR);
         size = (long) logicalAxioms(condLocalityExtractor.extract(signature)).size();
         tmp = (System.currentTimeMillis() - t);
         s = s + size + " \t " + tmp + " \t ";
@@ -331,8 +357,8 @@ public class CModTest {
 
             //second version
             condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, root_ontology, ModuleType.STAR);
-            Set<OWLAxiom> normlalizedExtrAxioms=getNormalisedAxioms(manager.createOntology(condLocalityExtractor.extract(signature)));
-            OWLOntology o1=manager.createOntology(normlalizedExtrAxioms);
+            Set<OWLAxiom> normalizedExtrAxioms=getNormalisedAxioms(manager.createOntology(condLocalityExtractor.extract(signature)));
+            OWLOntology o1=manager.createOntology(normalizedExtrAxioms);
             prisMextractor1 = new PrisM(o1, InseparabilityRelation.MODEL_INSEPARABILITY, nThreads);
 
             size = prisMextractor1.extract(signature).size();
@@ -502,6 +528,13 @@ public class CModTest {
             System.out.println("\nDataProperties: " + root_ontology.getDataPropertiesInSignature().size());
             System.out.println("\nIndividuals: " + root_ontology.getIndividualsInSignature().size());
 
+            int ObjectPropertyAssertionsCount = 0;
+            for(OWLAxiom ax : root_ontology.getABoxAxioms(INCLUDED)) {
+                if (ax.isOfType(AxiomType.DATA_PROPERTY_ASSERTION) || ax.isOfType(AxiomType.OBJECT_PROPERTY_ASSERTION))
+                    ObjectPropertyAssertionsCount++;
+            }
+            System.out.println("\nObjectProperties assertions:" + ObjectPropertyAssertionsCount);
+
             if(prismOption==PrismOption.WITH_PRISM){
                 normalisedAxioms = getNormalisedAxioms(root_ontology);
                 normalisedOntology = manager.createOntology(normalisedAxioms, IRI.create(root_ontology_iri.replace(".owl", "_normalised.owl")));
@@ -537,17 +570,23 @@ public class CModTest {
 
     static void unloadOntology(){
         manager.removeOntology(root_ontology);
+        if(prismOption == PrismOption.WITH_PRISM) {
+            manager.removeOntology(normalisedOntology);
+        }
+        manager = OWLManager.createOWLOntologyManager();
         System.out.println("Unloaded");
     }
 
 
-    protected static Set<OWLAxiom> getNormalisedAxioms(OWLOntology o) {
+    protected static Set<OWLAxiom> getNormalisedAxioms(OWLOntology o) throws OWLOntologyCreationException {
         RLPlusOntology owlOntology = new RLPlusOntology();
         owlOntology.load(o, new NullaryBottom());
         owlOntology.simplify();
         Set<OWLAxiom> ret = clausifyAndTurnToAxioms(owlOntology.getTBox());
-        String aboxOWLFile = owlOntology.getABoxPath();
-        ret.addAll(OWLHelper.loadOntology(aboxOWLFile).getAxioms());
+        if (ontype != TestCase.DOLCE_NO_ABOX) {
+            String aboxOWLFile = owlOntology.getABoxPath();
+            ret.addAll(OWLHelper.loadOntology(aboxOWLFile).getAxioms());
+        }
         return ret;
     }
 
@@ -612,43 +651,47 @@ public class CModTest {
     }
 
 
-    protected static String[] selectOntologies(String folder, TestCase ontype){
+    protected static String[] selectOntologies(String folder, TestCase ontype, int ontology_index){
         String[] args=null;
         switch (ontype){
             case BIOPORTAL:
                 args= new String[]{
                         folder + "/1-insecth.insecth.3.owl.xml",
-                        folder + "/2-admin.nurse-administrator.1.owl.xml"//,
-          //            folder + "/3-surgical.nurse-surgical.1.owl.xml",
-          //            folder + "/4-trans.nurse-transitional.1.owl.xml",
-          //            folder + "/5-nmosp.neuromorphoorg-species-ontology.15.owl.xml",
-          //            folder + "/6-nemo.neural-electromagnetic-ontology.24.owl.xml",
-          //            folder + "/7-mwla.medical-web-lifestyle-aggregator.1.owl.xml",
-          //            folder + "/8-ccon.cerrado-concepts-and-plant-community-dynamics.8.owl.xml",
-          //            folder + "/9-bof.biodiversity-ontology.2.owl.xml",
-          //            folder + "/10-nmobr.neuromorphoorg-brain-region-ontologies.30.owl.xml",
-          //            folder + "/11-hao.hymenoptera-anatomy-ontology.24.owl.xml",
-          //            folder + "/12-ontoad.bilingual-ontology-of-alzheimers-disease-and-related-diseases.2.owl.xml",
-          //            folder + "/13-mono.monogenean-ontology.2.owl.xml",
-          //            folder + "/14-pdo_cas.plant-diversity-ontology.1.owl.xml",
-          //            folder + "/15-cu-vo.venom-ontology.1.owl.xml",
-          //            folder + "/16-ncit.national-cancer-institute-thesaurus.47.owl.xml",
-          //            folder + "/17-biomodels.biomodels-ontology.3.owl.xml"
+                        folder + "/2-admin.nurse-administrator.1.owl.xml",
+                        folder + "/3-surgical.nurse-surgical.1.owl.xml",
+                        folder + "/4-trans.nurse-transitional.1.owl.xml",
+                        folder + "/5-nmosp.neuromorphoorg-species-ontology.15.owl.xml",
+                        folder + "/6-nemo.neural-electromagnetic-ontology.24.owl.xml",
+                        folder + "/7-mwla.medical-web-lifestyle-aggregator.1.owl.xml",
+                        folder + "/8-ccon.cerrado-concepts-and-plant-community-dynamics.8.owl.xml",
+                        folder + "/9-bof.biodiversity-ontology.2.owl.xml",
+                        folder + "/10-nmobr.neuromorphoorg-brain-region-ontologies.30.owl.xml",
+                        folder + "/11-hao.hymenoptera-anatomy-ontology.24.owl.xml",
+                        folder + "/12-ontoad.bilingual-ontology-of-alzheimers-disease-and-related-diseases.2.owl.xml",
+                        folder + "/13-mono.monogenean-ontology.2.owl.xml",
+                        folder + "/14-pdo_cas.plant-diversity-ontology.1.owl.xml",
+                        folder + "/15-cu-vo.venom-ontology.1.owl.xml",
+                        folder + "/16-ncit.national-cancer-institute-thesaurus.47.owl.xml",
+                        folder + "/17-biomodels.biomodels-ontology.3.owl.xml"
                         };
                 break;
             case DOLCE:
-                args= new String[]{
-                        //folder + "/00001_normalised4PrisM.owl",
-                        //folder + "/00024_normalised4PrisM.owl",
-                        folder + "/00347_normalised4PrisM.owl",
-                        //folder + "/00354_normalised4PrisM.owl",
-                        //folder + "/00350_normalised4PrisM.owl",
-                        //folder + "/00351_normalised4PrisM.owl",
+            case DOLCE_NO_ABOX:
+                String[] dolce_ontologies = new String[] {
+                        folder + "/00001_normalised4PrisM.owl",
+                        folder + "/00024_normalised4PrisM.owl",
+                        folder + "/00347_normalised4PrisM.owl", // fallisce-random
+                        folder + "/00350_normalised4PrisM.owl",
+                        folder + "/00351_normalised4PrisM.owl",
+                        folder + "/00354_normalised4PrisM.owl",
                         folder + "/00463_normalised4PrisM.owl",
-                        //folder + "/00471_normalised4PrisM.owl",
-                        //folder + "/00477_normalised4PrisM.owl",
-                        //folder + "/00545_normalised4PrisM.owl",
+                        folder + "/00471_normalised4PrisM.owl",
+                        //folder + "/00477_normalised4PrisM.owl", // fallisce-genuine; fallisce-random
+                        folder + "/00545_normalised4PrisM.owl",
                         folder + "/00775_normalised4PrisM.owl"
+                };
+                args= new String[]{
+                        dolce_ontologies[ontology_index],
                         };
                 break;
             default:
@@ -661,7 +704,7 @@ public class CModTest {
 
     protected static Set<OWLAxiom> logicalAxioms(Set<OWLAxiom> axioms) {
         Set<OWLAxiom> logicalAxioms = new HashSet<>();
-        for (OWLAxiom axiom: axioms) {
+        for (OWLAxiom axiom : axioms) {
             if (axiom.isOfType(AxiomType.TBoxAxiomTypes) ||
                     axiom.isOfType(AxiomType.ABoxAxiomTypes) ||
                     axiom.isOfType(AxiomType.RBoxAxiomTypes)) {
@@ -708,6 +751,8 @@ public class CModTest {
 
 
     protected void printStatistics() {
+        long signatureSizeLength = (long) signatureSize.size();
+
         long botSizeLength= (long) botOWLApiSize.size();
         long botTmpLength= (long) botOWLApiTmp.size();
 
@@ -728,15 +773,15 @@ public class CModTest {
 
 
 
-        double botSizeAverage, botTmpAverage, starSizeAverage, starTmpAverage,
+        double signatureSizeAverage, botSizeAverage, botTmpAverage, starSizeAverage, starTmpAverage,
                 condBotSizeAverage, condBotTmpAverage, condStarSizeAverage, condStarTmpAverage,
                 prismSizeAverage,prismTmpAverage, combinedSizeAverage, combinedTmpAverage;
 
-        double botSizeSD, botTmpSD, starSizeSD, starTmpSD,
+        double signatureSizeSD, botSizeSD, botTmpSD, starSizeSD, starTmpSD,
                 condBotSizeSD, condBotTmpSD, condStarSizeSD, condStarTmpSD,
                 prismSizeSD,prismTmpSD, combinedSizeSD, combinedTmpSD;
 
-        long botSizeMedian, botTmpMedian, starSizeMedian, starTmpMedian,
+        long signatureSizeMedian, botSizeMedian, botTmpMedian, starSizeMedian, starTmpMedian,
                 condBotSizeMedian, condBotTmpMedian, condStarSizeMedian, condStarTmpMedian,
                 prismSizeMedian, prismTmpMedian,  combinedSizeMedian, combinedTmpMedian;
 
@@ -750,6 +795,7 @@ public class CModTest {
 
 
         //Sort Data
+        Collections.sort(signatureSize);
         Collections.sort(botOWLApiSize);
         Collections.sort(botOWLApiTmp);
         Collections.sort(starOWLApiSize);
@@ -765,8 +811,19 @@ public class CModTest {
 
 
         //Compute average, SD adn median for the variable Size
+        long signatureSizeAcc=0;
+        for(int i = 0; i < signatureSizeLength; i++)
+            signatureSizeAcc+=signatureSize.get(i);
+        signatureSizeAverage = ((double) signatureSizeAcc) / signatureSizeLength;
 
-        long botSizeAcc=0;
+        double quadSignatureSizeAcc=0;
+        for(int i=0;i<signatureSizeLength ;i++)
+            quadSignatureSizeAcc+= Math.pow(signatureSize.get(i)-signatureSizeAverage,2);
+        signatureSizeSD=  Math.sqrt(quadSignatureSizeAcc/(signatureSizeLength-1));
+
+        signatureSizeMedian=signatureSize.get((int)signatureSizeLength/2);
+
+        /*long botSizeAcc=0;
         for(int i=0;i<botSizeLength ;i++)
             botSizeAcc+=botOWLApiSize.get(i);
         botSizeAverage=((double) botSizeAcc)/botSizeLength;
@@ -776,9 +833,9 @@ public class CModTest {
             quadBotSizeAcc+= Math.pow(botOWLApiSize.get(i)-botSizeAverage,2);
         botSizeSD=  Math.sqrt(quadBotSizeAcc/(botSizeLength-1));
 
-        botSizeMedian=botOWLApiSize.get((int)botSizeLength/2);
+        botSizeMedian=botOWLApiSize.get((int)botSizeLength/2);*/
 
-        long starSizeAcc=0;
+        /*long starSizeAcc=0;
         for(int i=0;i<starSizeLength ;i++)
             starSizeAcc+=starOWLApiSize.get(i);
         starSizeAverage=((double) starSizeAcc)/starSizeLength;
@@ -788,9 +845,9 @@ public class CModTest {
             quadStarSizeAcc+= Math.pow(starOWLApiSize.get(i)-starSizeAverage,2);
         starSizeSD= Math.sqrt(quadStarSizeAcc/(starSizeLength-1));
 
-        starSizeMedian=starOWLApiSize.get((int)starSizeLength/2);
+        starSizeMedian=starOWLApiSize.get((int)starSizeLength/2);*/
 
-        long condBotSizeAcc=0;
+        /*long condBotSizeAcc=0;
         for(int i=0;i<condBotSizeLength ;i++)
             condBotSizeAcc+=condBotOWLApiSize.get(i);
         condBotSizeAverage=((double) condBotSizeAcc)/condBotSizeLength;
@@ -800,7 +857,7 @@ public class CModTest {
             quadCondBotSizeAcc+= Math.pow(condBotOWLApiSize.get(i)-condBotSizeAverage,2);
         condBotSizeSD=  Math.sqrt(quadCondBotSizeAcc/(condBotSizeLength-1));
 
-        condBotSizeMedian=condBotOWLApiSize.get((int)condBotSizeLength/2);
+        condBotSizeMedian=condBotOWLApiSize.get((int)condBotSizeLength/2);*/
 
         long condStarSizeAcc=0;
         for(int i=0;i<condStarSizeLength ;i++)
@@ -853,7 +910,7 @@ public class CModTest {
         //Compute average and SD for the variable Tmp
 
 
-        long botTmpAcc=0;
+        /*long botTmpAcc=0;
         for(int i=0;i<botTmpLength ;i++)
             botTmpAcc+=botOWLApiTmp.get(i);
         botTmpAverage=((double) botTmpAcc)/botTmpLength;
@@ -864,9 +921,9 @@ public class CModTest {
         botTmpSD=  Math.sqrt(quadBotTmpAcc/(botTmpLength-1));
 
 
-        botTmpMedian=botOWLApiTmp.get((int)botTmpLength/2);
+        botTmpMedian=botOWLApiTmp.get((int)botTmpLength/2);*/
 
-        long starTmpAcc=0;
+        /*long starTmpAcc=0;
         for(int i=0;i<starTmpLength ;i++)
             starTmpAcc+=starOWLApiTmp.get(i);
         starTmpAverage=((double) starTmpAcc)/starTmpLength;
@@ -876,9 +933,9 @@ public class CModTest {
             quadStarTmpAcc+= Math.pow(starOWLApiTmp.get(i)-starTmpAverage,2);
         starTmpSD=  Math.sqrt(quadStarTmpAcc/(starTmpLength-1));
 
-        starTmpMedian=starOWLApiTmp.get((int)starTmpLength/2);
+        starTmpMedian=starOWLApiTmp.get((int)starTmpLength/2);*/
 
-        long condBotTmpAcc=0;
+        /*long condBotTmpAcc=0;
         for(int i=0;i<condBotTmpLength ;i++)
             condBotTmpAcc+=condBotOWLApiTmp.get(i);
         condBotTmpAverage=((double) condBotTmpAcc)/condBotTmpLength;
@@ -888,7 +945,7 @@ public class CModTest {
             quadCondBotTmpAcc+= Math.pow(condBotOWLApiTmp.get(i)-condBotTmpAverage,2);
         condBotTmpSD=  Math.sqrt(quadCondBotTmpAcc/(condBotTmpLength-1));
 
-        condBotTmpMedian=condBotOWLApiTmp.get((int)condBotTmpLength/2);
+        condBotTmpMedian=condBotOWLApiTmp.get((int)condBotTmpLength/2);*/
 
 
         long condStarTmpAcc=0;
@@ -946,6 +1003,8 @@ public class CModTest {
 
         System.out.println("\n"+"STATISTICS of "+root_ontology_iri+"\n");
 
+        System.out.println("Signature size: "+signatureSizeAverage+"+/-"+signatureSizeSD+" "+signatureSizeMedian);
+
         System.out.println("Lengths: "+botSizeLength+" "+botTmpLength+" "
                 +starSizeLength+" "+starTmpLength+" "+condBotSizeLength+" "
                 +condStarSizeLength+" "+condStarTmpLength);
@@ -954,23 +1013,31 @@ public class CModTest {
 
         System.out.println("Type: mean +/- SD median");
 
-        System.out.println("BOT SIZE: "+botSizeAverage+"+/-"+botSizeSD+" "+botSizeMedian);
-        System.out.println("STAR SIZE: "+starSizeAverage+"+/-"+starSizeSD+" "+starSizeMedian);
-        System.out.println("CBOT SIZE: "+condBotSizeAverage+"+/-"+condBotSizeSD+" "+condBotSizeMedian);
+        //System.out.println("BOT SIZE: "+botSizeAverage+"+/-"+botSizeSD+" "+botSizeMedian);
+        //System.out.println("STAR SIZE: "+starSizeAverage+"+/-"+starSizeSD+" "+starSizeMedian);
+        //System.out.println("CBOT SIZE: "+condBotSizeAverage+"+/-"+condBotSizeSD+" "+condBotSizeMedian);
         System.out.println("CSTAR SIZE: "+condStarSizeAverage+"+/-"+condStarSizeSD+" "+condStarSizeMedian);
         if(prismOption==PrismOption.WITH_PRISM) {
             System.out.println("PRISM SIZE: " + prismSizeAverage + "+/-" + prismSizeSD + " " + prismSizeMedian);
-            System.out.println("PRISM SIZE: " + combinedSizeAverage + "+/-" + combinedSizeSD + " " + combinedSizeMedian);
+            System.out.println("CSTAR + PRISM SIZE: " + combinedSizeAverage + "+/-" + combinedSizeSD + " " + combinedSizeMedian);
         }
         System.out.println("\n");
-        System.out.println("BOT TMP: "+botTmpAverage+"+/-"+botTmpSD+" "+botTmpMedian);
-        System.out.println("STAR TMP: "+starTmpAverage+"+/-"+starTmpSD+" "+starTmpMedian);
-        System.out.println("CBOT TMP: "+condBotTmpAverage+"+/-"+condBotTmpSD+" "+condBotTmpMedian);
+        //System.out.println("BOT TMP: "+botTmpAverage+"+/-"+botTmpSD+" "+botTmpMedian);
+        //System.out.println("STAR TMP: "+starTmpAverage+"+/-"+starTmpSD+" "+starTmpMedian);
+        //System.out.println("CBOT TMP: "+condBotTmpAverage+"+/-"+condBotTmpSD+" "+condBotTmpMedian);
         System.out.println("CSTAR TMP: "+condStarTmpAverage+"+/-"+condStarTmpSD+" "+condStarTmpMedian);
         if(prismOption==PrismOption.WITH_PRISM) {
             System.out.println("PRISM TMP: " + prismTmpAverage + "+/-" + prismTmpSD + " " + prismTmpMedian);
-            System.out.println("PRISM TMP: " + combinedTmpAverage + "+/-" + combinedTmpSD + " " + combinedTmpMedian);
+            System.out.println("CSTAR + PRISM TMP: " + combinedTmpAverage + "+/-" + combinedTmpSD + " " + combinedTmpMedian);
+
         }
+        System.out.println("LATEX: " + condStarSizeAverage + "/" + condStarSizeSD + "/" + condStarSizeMedian + " & "
+                                     + prismSizeAverage + "/" + prismSizeSD + "/" + prismSizeMedian + " & "
+                                     + combinedSizeAverage + "/" + combinedSizeSD + "/" + combinedSizeMedian + " \\ "
+                                     + condStarTmpAverage + "/" + condStarTmpSD + "/" + condStarTmpMedian + " & "
+                                     + prismTmpAverage + "/" + prismTmpSD + "/" + prismTmpMedian + " & "
+                                     + combinedTmpAverage + "/" + combinedTmpSD + "/" + combinedTmpMedian + " \\ ");
+
         System.out.println("\n");
     }
 

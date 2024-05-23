@@ -17,6 +17,19 @@
 					<target>8</target>
 				</configuration>
 			</plugin>
+                        <plugin>
+                              <artifactId>maven-assembly-plugin</artifactId>
+                              <configuration>
+                                <archive>
+                                  <manifest>
+                                    <mainClass>it.unina.dieti.TestRunner</mainClass>
+                                  </manifest>
+                                </archive>
+                                <descriptorRefs>
+                                  <descriptorRef>jar-with-dependencies</descriptorRef>
+                                </descriptorRefs>
+                              </configuration>
+                            </plugin>
 		</plugins>
 	</build>
 	<parent>
@@ -37,6 +50,11 @@
 			<scope>system</scope>
 			<systemPath>${project.basedir}/lib/uber-PrisM-0.0.1-SNAPSHOT.jar</systemPath>
 		</dependency>
+                <dependency>
+                    <groupId>org.jetbrains</groupId>
+                    <artifactId>annotations</artifactId>
+                    <version>13.0</version>
+                </dependency>
 		<dependency>
 			<groupId>${project.groupId}</groupId>
 			<artifactId>owlapi-api</artifactId>
@@ -52,5 +70,10 @@
 			<artifactId>owlapi-api</artifactId>
 			<version>5.1.7</version>
 		</dependency>
+                <dependency>
+                    <groupId>net.sourceforge.owlapi</groupId>
+                    <artifactId>owlapi-osgidistribution</artifactId>
+                    <version>4.0.2</version>
+                </dependency>
 	</dependencies>
 </project>
