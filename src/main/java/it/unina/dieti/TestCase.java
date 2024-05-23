@@ -115,7 +115,7 @@ public class TestCase implements Serializable {
     private Set<OWLAxiom> preprocessABox(OWLOntology ontology, Set<OWLEntity> signature) {
         Set<OWLAxiom> ret = new HashSet<>();
         Set<OWLEntity> currSig = signature;
-        Set<OWLAxiom> originalABox = ontology.getAxioms();
+        Set<OWLAxiom> originalABox = ontology.getABoxAxioms();
         boolean keepGoing = true;
         while(keepGoing) {
             // Update current signature
