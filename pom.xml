@@ -22,7 +22,7 @@
                               <configuration>
                                 <archive>
                                   <manifest>
-                                    <mainClass>it.unina.dieti.TestRunner</mainClass>
+                                    <mainClass>it.unina.dieti.Tests</mainClass>
                                   </manifest>
                                 </archive>
                                 <descriptorRefs>

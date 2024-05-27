@@ -7,6 +7,7 @@ import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
+import java.io.EOFException;
 
 
 public class TestCaseSerialization {
@@ -17,11 +18,15 @@ public class TestCaseSerialization {
 
         boolean keepReading = true;
         while (keepReading) {
-            TestCase test = (TestCase) objectstream.readObject();
-            if (test != null) {
-                testSuite.add(test);
-            }
-            else {
+            try {
+                TestCase test = (TestCase) objectstream.readObject();
+                if (test != null) {
+                    testSuite.add(test);
+                }
+                else {
+                    keepReading = false;
+                }
+            } catch (EOFException e) {
                 keepReading = false;
             }
         }
