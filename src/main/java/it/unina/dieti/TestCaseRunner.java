@@ -9,14 +9,16 @@ import java.util.Collection;
 import java.util.Iterator;
 
 
-import uk.ac.manchester.cs.owlapi.modularity.SyntacticLocalityModuleExtractor;
-import uk.ac.manchester.cs.owlapi.modularity.ModuleType;
-import uk.ac.ox.cs.prism.PrisM;
 import uk.ac.ox.cs.prism.PrisM.InseparabilityRelation;
-import uk.ac.ox.cs.prism.util.Utility_PrisM;
+import it.unina.dieti.Extractor;
+import it.unina.dieti.TBSExtractor;
+import it.unina.dieti.CModExtractor;
+import it.unina.dieti.CondModExtractor;
+import it.unina.dieti.PreprocPrisMExtractor;
 
 import java.util.Set;
 import java.util.HashSet;
+import java.util.ArrayList;
 import java.util.Collection;
 import java.io.OutputStream;
 import java.io.PrintStream;
@@ -32,19 +34,20 @@ public class TestCaseRunner {
         this.manager = manager;
     }
 
-    public void run(TestCase testDef, OutputStream out) throws OWLOntologyCreationException {
+    private void runExtractors(TestCase testDef, OutputStream out, ArrayList<Extractor> extractors) throws OWLOntologyCreationException {
+        if (extractors.isEmpty()) return;
+
         OWLOntology ontology = manager.loadOntology(IRI.create(testDef.getOntologyPath()));
         int counter = 0;
-        StatisticsBuilder tbsSize = new StatisticsBuilder();
-        StatisticsBuilder tbsTime = new StatisticsBuilder();
-        StatisticsBuilder condModSize = new StatisticsBuilder();
-        StatisticsBuilder condModTime = new StatisticsBuilder();
-        StatisticsBuilder prism1Size = new StatisticsBuilder();
-        StatisticsBuilder prism1Time = new StatisticsBuilder();
-        StatisticsBuilder prism2Size = new StatisticsBuilder();
-        StatisticsBuilder prism2Time = new StatisticsBuilder();
-        StatisticsBuilder prism3Size = new StatisticsBuilder();
-        StatisticsBuilder prism3Time = new StatisticsBuilder();
+
+        ArrayList<StatisticsBuilder> sizeStatistics = new ArrayList<>(extractors.size());
+        ArrayList<StatisticsBuilder> timeStatistics = new ArrayList<>(extractors.size());
+
+        for (int i = 0; i < extractors.size(); i++) {
+            sizeStatistics.add(new StatisticsBuilder());
+            timeStatistics.add(new StatisticsBuilder());
+        }
+
 
         StatisticsBuilder sigLen = new StatisticsBuilder();
         StatisticsBuilder sigConcepts = new StatisticsBuilder();
@@ -92,53 +95,16 @@ public class TestCaseRunner {
             sigIndividuals.addData(individualCount);
 
             try {
-                if (Generals.debug()) {
-                    System.err.println("Running TopBottomStar");
-                }
-                t0 = System.currentTimeMillis();
-                size = topBottomTest(ontology, signature);
-                t1 = System.currentTimeMillis();
-                tbsSize.addData(size);
-                tbsTime.addData(t1 - t0);
-
-                if (Generals.debug()) {
-                    System.err.println("Running cMod*");
-                }
-                t0 = System.currentTimeMillis();
-                size = condModTest(ontology, signature);
-                t1 = System.currentTimeMillis();
-                condModSize.addData(size);
-                condModTime.addData(t1 - t0);
-
-                if (testDef.withPrism()) {
+                for (int i = 0; i < extractors.size(); i++) {
                     if (Generals.debug()) {
-                        System.err.println("Running Chi_M with original KB");
+                        System.err.println("Running " + extractors.get(i).name());
                     }
+
                     t0 = System.currentTimeMillis();
-                    size = prismTest(ontology, signature, InseparabilityRelation.MODEL_INSEPARABILITY, nThreads, false);
+                    size = logicalAxioms(extractors.get(i).runExtractor(manager, ontology, signature)).size();
                     t1 = System.currentTimeMillis();
-                    prism1Size.addData(size);
-                    prism1Time.addData(t1 - t0);
-
-                    if (Generals.debug()) {
-                        System.err.println("Running Chi_M with preprocessed KB");
-                    }
-                    t0 = System.currentTimeMillis();
-                    size = prismTest(ontology, signature, InseparabilityRelation.MODEL_INSEPARABILITY, nThreads, true);
-                    t1 = System.currentTimeMillis();
-                    prism2Size.addData(size);
-                    prism2Time.addData(t1 - t0);
-
-
-                    if (Generals.debug()) {
-                        System.err.println("Running Chi_WQ with original KB");
-                    }
-                    t0 = System.currentTimeMillis();
-                    size = prismTest(ontology, signature, InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads, false);
-                    t1 = System.currentTimeMillis();
-                    prism3Size.addData(size);
-                    prism3Time.addData(t1 - t0);
-
+                    sizeStatistics.get(i).addData(size);
+                    timeStatistics.get(i).addData(t1 - t0);
                 }
             } catch (Exception e) {
                 counter--;
@@ -147,6 +113,12 @@ public class TestCaseRunner {
             }
         }
         manager.removeOntology(ontology);
+
+        if (Generals.debug()) {
+            System.err.println("Printing statistics");
+        }
+
+        t0 = System.currentTimeMillis();
 
         // Print statistics
         PrintStream p = new PrintStream(out);
@@ -158,55 +130,63 @@ public class TestCaseRunner {
         p.println("\tIndividuals count: " + sigIndividuals.computeStatistics().toString());
         p.println("Extractors statistics:\n");
 
-        StatisticsBuilder.Statistics tbsSizeStat = tbsSize.computeStatistics();
-        StatisticsBuilder.Statistics condModSizeStat = condModSize.computeStatistics();
-        StatisticsBuilder.Statistics prism1SizeStat = null;
-        StatisticsBuilder.Statistics prism2SizeStat = null;
-        StatisticsBuilder.Statistics prism3SizeStat = null;
-        if (testDef.withPrism()) {
-            prism1SizeStat = prism1Size.computeStatistics();
-            prism2SizeStat = prism2Size.computeStatistics();
-            prism3SizeStat = prism3Size.computeStatistics();
-            prism3SizeStat = prism3Size.computeStatistics();
+        ArrayList<StatisticsBuilder.Statistics> sizeResults = new ArrayList<>(extractors.size());
+        for (StatisticsBuilder sizeStat : sizeStatistics) {
+            sizeResults.add(sizeStat.computeStatistics());
         }
-        p.println("\tSTAR SIZE: " + tbsSizeStat.toString());
-        p.println("\tCSTAR SIZE: " + condModSizeStat.toString());
-        if (testDef.withPrism()) {
-            p.println("\tPRISM CHI_M FULL KB SIZE: " + prism1SizeStat.toString());
-            p.println("\tPRISM CHI_M PREPROC KB SIZE: " + prism2SizeStat.toString());
-            p.println("\tPRISM CHI_WQ FULL KB SIZE: " + prism3SizeStat.toString());
+
+        for (int i = 0; i < extractors.size(); i++) {
+            p.println("\t" + extractors.get(i).name() + " SIZE: " + sizeResults.get(i).toString());
         }
 
         p.println("\n");
 
-        StatisticsBuilder.Statistics tbsTimeStat = tbsTime.computeStatistics();
-        StatisticsBuilder.Statistics condModTimeStat = condModTime.computeStatistics();
-        StatisticsBuilder.Statistics prism1TimeStat = null;
-        StatisticsBuilder.Statistics prism2TimeStat = null;
-        StatisticsBuilder.Statistics prism3TimeStat = null;
-        if (testDef.withPrism()) {
-            prism1TimeStat = prism1Time.computeStatistics();
-            prism2TimeStat = prism2Time.computeStatistics();
-            prism3TimeStat = prism3Time.computeStatistics();
-            prism3TimeStat = prism3Time.computeStatistics();
-        }
-        p.println("\tSTAR TIME: " + tbsTimeStat.toString());
-        p.println("\tCSTAR TIME: " + condModTimeStat.toString());
-        if (testDef.withPrism()) {
-            p.println("\tPRISM CHI_M ORIGINAL KB TIME: " + prism1TimeStat.toString());
-            p.println("\tPRISM CHI_M PREPROC KB TIME: " + prism2TimeStat.toString());
-            p.println("\tPRISM CHI_WQ ORIGINAL KB TIME: " + prism3TimeStat.toString());
+
+        ArrayList<StatisticsBuilder.Statistics> timeResults = new ArrayList<>(extractors.size());
+        for (StatisticsBuilder timeStat : timeStatistics) {
+            timeResults.add(timeStat.computeStatistics());
         }
 
-        p.println("\tLATEX FORMAT: " + tbsSizeStat.latexPrint() + " & " + condModSizeStat.latexPrint());
-        if (testDef.withPrism()) {
-            p.println(" & " + prism1SizeStat.latexPrint() + " & " + prism2SizeStat.latexPrint() + " & " + prism3SizeStat.latexPrint());
-        }
-        p.println("\\\\ & " + tbsTimeStat.latexPrint() + " & " + condModTimeStat.latexPrint());
-        if (testDef.withPrism()) {
-            p.println(" & " + prism1TimeStat.latexPrint() + " & " + prism2TimeStat.latexPrint() + " & " + prism3TimeStat.latexPrint());
+        for (int i = 0; i < extractors.size(); i++) {
+            p.println("\t" + extractors.get(i).name() + " TIME: " + timeResults.get(i).toString());
         }
 
+        p.println("\n");
+
+        p.print("\tLATEX FORMAT: ");
+        for (int i = 0; i < extractors.size(); i++) {
+            if (i > 0) {
+                p.print(" & ");
+            }
+            p.print(sizeResults.get(i).latexPrint());
+        }
+
+        p.print("\\\\ & ");
+        for (int i = 0; i < extractors.size(); i++) {
+            if (i > 0) {
+                p.print(" & ");
+            }
+            p.print(timeResults.get(i).latexPrint());
+        }
+        t1 = System.currentTimeMillis();
+
+        if (Generals.debug()) {
+            System.err.println("Statistics finished. It took: " + (t1 - t0) + " ms");
+        }
+    }
+
+    public void run(TestCase testDef, OutputStream out) throws OWLOntologyCreationException {
+        ArrayList<Extractor> extractors = new ArrayList<>();
+        extractors.add(new TBSExtractor());
+        extractors.add(new CModExtractor());
+        extractors.add(new CondModExtractor(new TBSExtractor()));
+        if (testDef.withPrism()) {
+            extractors.add(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
+            extractors.add(new PreprocPrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
+            extractors.add(new CondModExtractor(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads)));
+            extractors.add(new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads));
+        }
+        runExtractors(testDef, out, extractors);
     }
 
     private static Set<OWLAxiom> logicalAxioms(Set<OWLAxiom> axioms) {
@@ -220,80 +200,5 @@ public class TestCaseRunner {
         }
 
         return logicalAxioms;
-    }
-
-    private long topBottomTest(OWLOntology ontology, Set<OWLEntity> signature) {
-        SyntacticLocalityModuleExtractor localityExtractor = new SyntacticLocalityModuleExtractor(manager, ontology, ModuleType.STAR, 1);
-        long size = logicalAxioms(localityExtractor.extract(signature)).size();
-        return size;
-    }
-
-
-    private long condModTest(OWLOntology ontology, Set<OWLEntity> signature) {
-        it.unina.dieti.SyntacticLocalityModuleExtractor condLocalityExtractor = new it.unina.dieti.SyntacticLocalityModuleExtractor(manager, ontology, ModuleType.STAR);
-        long size = logicalAxioms(condLocalityExtractor.extract(signature)).size();
-        return size;
-    }
-
-    private Set<OWLAxiom> preprocessABox(OWLOntology ontology, Set<OWLEntity> signature) {
-        Set<OWLAxiom> ABox = ontology.getABoxAxioms(true);
-        Set<OWLAxiom> ABoxModule = new HashSet<>();
-        Set<OWLEntity> currSig = signature;
-        // helper register
-        Set<OWLAxiom> tmp = new HashSet<>();
-        boolean keepGoing;
-        do {
-            keepGoing = false;
-            for (OWLAxiom ax : ABox) {
-                Set<OWLNamedIndividual> axiomSig = ax.getIndividualsInSignature();
-                axiomSig.retainAll(currSig);
-                if (!axiomSig.isEmpty()) {
-                    // Add ax to tmp, so that we remember to remove it later from the ABox
-                    // this prevents concurrent access exceptions, we can't modify ABox
-                    // while we are iterating on it.
-                    tmp.add(ax);
-                    ABoxModule.add(ax);
-                    currSig.addAll(axiomSig);
-                    keepGoing = true;
-                }
-            }
-            for (OWLAxiom ax : tmp) {
-                ABox.remove(ax);
-            }
-            tmp.clear();
-        } while (keepGoing);
-        return ABoxModule;
-    }
-
-    private long prismTest(OWLOntology ontology, Set<OWLEntity> signature, InseparabilityRelation rel, int nThreads, boolean preprocessABox) throws OWLOntologyCreationException {
-        OWLOntology ont = ontology;
-        if (preprocessABox) {
-            Set<OWLAxiom> modifiedOntologyAxioms = ontology.getTBoxAxioms(true);
-            modifiedOntologyAxioms.addAll(ontology.getRBoxAxioms(true));
-            // Add preprocessed ABox
-            Set<OWLAxiom> preprocessedABox = preprocessABox(ontology, signature);
-            modifiedOntologyAxioms.addAll(preprocessedABox);
-            // Make normalised ontology
-            String ontologyIRI = manager.getOntologyDocumentIRI(ontology).toString().replace("<","").replace(">", "");
-            OWLOntology modifiedOntology = manager.createOntology(modifiedOntologyAxioms, IRI.create(ontologyIRI.replace(".owl", "_filtered_normalised.owl")));
-            ont = modifiedOntology;
-        }
-
-        Set<OWLEntity> signatureWithoutIndividuals = new HashSet<>();
-        for(OWLEntity e : signature) {
-            if (!(e instanceof OWLNamedIndividual)) {
-                signatureWithoutIndividuals.add(e);
-            }
-        }
-
-        PrisM prisMextractor = new PrisM(ont, rel, nThreads);
-        long size = logicalAxioms(prisMextractor.extract(signatureWithoutIndividuals)).size();
-        prisMextractor.finishDisposal();
-
-        // Clean the modified Ontology
-        if (preprocessABox) {
-            manager.removeOntology(ont);
-        }
-        return size;
     }
 }

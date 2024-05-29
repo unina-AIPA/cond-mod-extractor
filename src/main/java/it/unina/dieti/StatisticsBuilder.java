@@ -37,6 +37,9 @@ class StatisticsBuilder {
 
     public Statistics computeStatistics() {
         int pointsLen = points.size();
+        if (points.isEmpty()) {
+            return new Statistics(0, 0, 0);
+        }
         Collections.sort(points);
         long acc = 0;
         for (int i = 0; i < pointsLen; i++) {

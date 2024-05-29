@@ -13,14 +13,15 @@ import it.unina.dieti.TestCaseSerialization;
 public class Tests {
     static int nIterations = 400;
     static int nThreads = 8;
-    static String bioportalGenuineTestLocation = "/home/francesco/condModExtractor/testing-dir/bioportal_genuine_test_suite";
-    static String bioportalRandomTestLocation = "/home/francesco/condModExtractor/testing-dir/bioportal_random_test_suite";
-    static String bioportalGenuineOutputLocation = "/home/francesco/condModExtractor/testing-dir/BIOPORTAL_GENUINE.txt";
-    static String bioportalRandomOutputLocation = "/home/francesco/condModExtractor/testing-dir/BIOPORTAL_RANDOM.txt";
-    static String dolceGenuineTestLocation = "/home/francesco/condModExtractor/testing-dir/dolce_genuine_test_suite";
-    static String dolceRandomTestLocation = "/home/francesco/condModExtractor/testing-dir/dolce_random_test_suite";
-    static String dolceGenuineOutputLocation = "/home/francesco/condModExtractor/testing-dir/DOLCE_GENUINE.txt";
-    static String dolceRandomOutputLocation = "/home/francesco/condModExtractor/testing-dir/DOLCE_RANDOM.txt";
+    static String folder = "/home/francesco/condModExtractor/testing-dir/";
+    static String bioportalGenuineTestLocation = folder + "signatures/bioportal_genuine_test_suite";
+    static String bioportalRandomTestLocation = folder + "signatures/bioportal_random_test_suite";
+    static String bioportalGenuineOutputLocation = folder + "reports/BIOPORTAL_GENUINE.txt";
+    static String bioportalRandomOutputLocation = folder + "reports/BIOPORTAL_RANDOM.txt";
+    static String dolceGenuineTestLocation = folder + "signatures/dolce_genuine_test_suite";
+    static String dolceRandomTestLocation = folder + "signatures/dolce_random_test_suite";
+    static String dolceGenuineOutputLocation = folder + "reports/DOLCE_GENUINE.txt";
+    static String dolceRandomOutputLocation = folder + "reports/DOLCE_RANDOM.txt";
 
     public static void main(String[] args) {
         if (args.length < 1) {
