@@ -49,10 +49,10 @@ public class TestGenerator {
             "00350_normalised4PrisM.owl",
             "00351_normalised4PrisM.owl",
             "00354_normalised4PrisM.owl",
-            "00463_normalised4PrisM.owl",
-            "00471_normalised4PrisM.owl",
+            "00463_normalised4PrisM-no-blanks.owl",
+            //"00471_normalised4PrisM.owl",
             //"00477_normalised4PrisM.owl", // fallisce-genuine; fallisce-random
-            "00545_normalised4PrisM.owl",
+            //"00545_normalised4PrisM.owl",
             "00775_normalised4PrisM.owl"
         };
         generateTests(g, dolceFolder, dolceOntologies, dolceGenuineTestOutput, dolceRandomTestOutput,true);
@@ -63,6 +63,9 @@ public class TestGenerator {
             ArrayList<TestCase> genuineTests = new ArrayList<TestCase>();
             ArrayList<TestCase> randomTests = new ArrayList<TestCase>();
             for (String ontology: ontologies) {
+                if (Generals.debug()) {
+                    System.err.println("Generating signature for ontology: " + folder + ontology);
+                }
                 OWLOntology ont = manager.loadOntology(IRI.create(folder + ontology));
                 Set<Set<OWLEntity>> genuineSignatures = g.generateGenuineSignature(ont);
                 Set<Set<OWLEntity>> randomSignatures = g.generateRandomSignature(ont);

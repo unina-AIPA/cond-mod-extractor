@@ -15,6 +15,8 @@ import it.unina.dieti.TBSExtractor;
 import it.unina.dieti.CModExtractor;
 import it.unina.dieti.CondModExtractor;
 import it.unina.dieti.PreprocPrisMExtractor;
+import it.unina.dieti.PrisMExtractor;
+import it.unina.dieti.ABoxPreprocessor;
 
 import java.util.Set;
 import java.util.HashSet;
@@ -25,28 +27,32 @@ import java.io.PrintStream;
 import it.unina.dieti.StatisticsBuilder;
 
 public class TestCaseRunner {
-    int nThreads;
+    ArrayList<Extractor> extractors;
     OWLOntologyManager manager;
+    int nThreads;
 
 
     public TestCaseRunner(OWLOntologyManager manager, int nThreads) {
-        this.nThreads = nThreads;
         this.manager = manager;
+        this.nThreads = nThreads;
+        this.extractors = new ArrayList<>();
+        extractors.add(new TBSExtractor());
+        extractors.add(new CModExtractor());
+        extractors.add(new CondModExtractor(new TBSExtractor()));
+        extractors.add(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
+        extractors.add(new PreprocPrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
+        extractors.add(new CondModExtractor(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads)));
+        extractors.add(new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads));
     }
 
-    private void runExtractors(TestCase testDef, OutputStream out, ArrayList<Extractor> extractors) throws OWLOntologyCreationException {
+    private void runExtractor(TestCase testDef, OutputStream out, Extractor extractor) throws OWLOntologyCreationException {
         if (extractors.isEmpty()) return;
 
         OWLOntology ontology = manager.loadOntology(IRI.create(testDef.getOntologyPath()));
         int counter = 0;
 
-        ArrayList<StatisticsBuilder> sizeStatistics = new ArrayList<>(extractors.size());
-        ArrayList<StatisticsBuilder> timeStatistics = new ArrayList<>(extractors.size());
-
-        for (int i = 0; i < extractors.size(); i++) {
-            sizeStatistics.add(new StatisticsBuilder());
-            timeStatistics.add(new StatisticsBuilder());
-        }
+        StatisticsBuilder sizeStatistics = new StatisticsBuilder();
+        StatisticsBuilder timeStatistics = new StatisticsBuilder();
 
 
         StatisticsBuilder sigLen = new StatisticsBuilder();
@@ -65,8 +71,10 @@ public class TestCaseRunner {
         long roleCount;
         long individualCount;
 
+        PrintStream p = new PrintStream(out);
+
         if (Generals.debug()) {
-            System.err.println("Running test case for ontology: " + testDef.getOntologyPath());
+            System.err.println("Extractor " + extractor.name() + ". Running test case for ontology: " + testDef.getOntologyPath());
         }
 
         for (Set<OWLEntity> signature: testDef.getSignatures()){
@@ -95,20 +103,19 @@ public class TestCaseRunner {
             sigIndividuals.addData(individualCount);
 
             try {
-                for (int i = 0; i < extractors.size(); i++) {
-                    if (Generals.debug()) {
-                        System.err.println("Running " + extractors.get(i).name());
-                    }
-
-                    t0 = System.currentTimeMillis();
-                    size = logicalAxioms(extractors.get(i).runExtractor(manager, ontology, signature)).size();
-                    t1 = System.currentTimeMillis();
-                    sizeStatistics.get(i).addData(size);
-                    timeStatistics.get(i).addData(t1 - t0);
+                if (Generals.debug()) {
+                    System.err.println("Running extractor: " + extractor.name());
                 }
+
+                t0 = System.currentTimeMillis();
+                size = logicalAxioms(extractor.runExtractor(manager, ontology, signature)).size();
+                t1 = System.currentTimeMillis();
+                sizeStatistics.addData(size);
+                timeStatistics.addData(t1 - t0);
             } catch (Exception e) {
                 counter--;
-                System.out.println("\nCATCHED EXCEPTION\n");
+                System.err.println("\nCATCHED EXCEPTION\n");
+                p.println("\nCAUGHT EXCEPTION\n");
                 e.printStackTrace();
             }
         }
@@ -118,10 +125,7 @@ public class TestCaseRunner {
             System.err.println("Printing statistics");
         }
 
-        t0 = System.currentTimeMillis();
-
         // Print statistics
-        PrintStream p = new PrintStream(out);
         p.println("\nSTATISTICS FOR " + testDef.getOntologyPath());
         p.println("Signature statistics:\n");
         p.println("\tSignature Length: " + sigLen.computeStatistics().toString());
@@ -130,30 +134,18 @@ public class TestCaseRunner {
         p.println("\tIndividuals count: " + sigIndividuals.computeStatistics().toString());
         p.println("Extractors statistics:\n");
 
-        ArrayList<StatisticsBuilder.Statistics> sizeResults = new ArrayList<>(extractors.size());
-        for (StatisticsBuilder sizeStat : sizeStatistics) {
-            sizeResults.add(sizeStat.computeStatistics());
-        }
-
-        for (int i = 0; i < extractors.size(); i++) {
-            p.println("\t" + extractors.get(i).name() + " SIZE: " + sizeResults.get(i).toString());
-        }
+        StatisticsBuilder.Statistics sizeResults = sizeStatistics.computeStatistics();
+        p.println("\t" + extractor.name() + " SIZE: " + sizeResults.toString());
 
         p.println("\n");
 
 
-        ArrayList<StatisticsBuilder.Statistics> timeResults = new ArrayList<>(extractors.size());
-        for (StatisticsBuilder timeStat : timeStatistics) {
-            timeResults.add(timeStat.computeStatistics());
-        }
-
-        for (int i = 0; i < extractors.size(); i++) {
-            p.println("\t" + extractors.get(i).name() + " TIME: " + timeResults.get(i).toString());
-        }
+        StatisticsBuilder.Statistics timeResults = timeStatistics.computeStatistics();
+        p.println("\t" + extractor.name() + " TIME: " + timeResults.toString());
 
         p.println("\n");
 
-        p.print("\tLATEX FORMAT: ");
+        /*p.print("\tLATEX FORMAT: ");
         for (int i = 0; i < extractors.size(); i++) {
             if (i > 0) {
                 p.print(" & ");
@@ -168,25 +160,60 @@ public class TestCaseRunner {
             }
             p.print(timeResults.get(i).latexPrint());
         }
-        t1 = System.currentTimeMillis();
-
-        if (Generals.debug()) {
-            System.err.println("Statistics finished. It took: " + (t1 - t0) + " ms");
-        }
+        */
     }
 
-    public void run(TestCase testDef, OutputStream out) throws OWLOntologyCreationException {
-        ArrayList<Extractor> extractors = new ArrayList<>();
-        extractors.add(new TBSExtractor());
-        extractors.add(new CModExtractor());
-        extractors.add(new CondModExtractor(new TBSExtractor()));
-        if (testDef.withPrism()) {
-            extractors.add(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
-            extractors.add(new PreprocPrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
-            extractors.add(new CondModExtractor(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads)));
-            extractors.add(new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads));
+    public void run(TestCase testDef, int extractorIndex, OutputStream out) throws OWLOntologyCreationException {
+        Extractor extractor = extractors.get(extractorIndex);
+        runExtractor(testDef, out, extractor);
+    }
+
+    /*public void runDiagnosticsCMod(TestCase testDef, PrintStream p) throws OWLOntologyCreationException {
+        OWLOntology ontology = manager.loadOntology(IRI.create(testDef.getOntologyPath()));
+        p.println("Statistics ABox for ontology: " + testDef.getOntologyPath());
+        Extractor ex = new CondModExtractor(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
+        StatisticsBuilder aboxSizeStat = new StatisticsBuilder();
+        for (Set<OWLEntity> signature: testDef.signatures) {
+            int aboxSize = logicalAxioms(ABoxPreprocessor.preprocessABox(ontology, signature)).size();
+            p.println("\tABox Size after preproc: " + aboxSize);
+            aboxSizeStat.addData(aboxSize);
         }
-        runExtractors(testDef, out, extractors);
+        Statistics aboxSize = aboxSizeStat.computeStatistics();
+        p.println("\tABox Size after preproc statistics: " + aboxSize.toString());
+        p.flush();
+        manager.removeOntology(ontology);
+    }*/
+
+    public void runDiagnosticsPrismWQ(TestCase testDef, PrintStream p) throws OWLOntologyCreationException {
+        OWLOntology ontology = manager.loadOntology(IRI.create(testDef.getOntologyPath()));
+        p.println("Statistics for ontology: " + testDef.getOntologyPath());
+        Extractor ex = new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads);
+        int counter = 0;
+        for (Set<OWLEntity> signature : testDef.getSignatures()) {
+            counter++;
+            if (counter > 10) break;
+
+            Set<OWLAxiom> m = ex.runExtractor(manager, ontology, signature);
+            p.println("\tSignature:");
+            p.println("\t\tSize: " + signature.size());
+            for (OWLEntity symbol : signature) {
+                p.print("\t\t" + symbol.toString() + ", ");
+            }
+            p.println("\n\n");
+            p.println("\tABox: ");
+            for (OWLAxiom ax : m) {
+                if (ax.isOfType(AxiomType.ABoxAxiomTypes)) {
+                    p.println("\t\t" + ax.toString());
+                }
+            }
+            p.println("\tTBox: ");
+            for (OWLAxiom ax : m) {
+                if (ax.isOfType(AxiomType.TBoxAxiomTypes) || ax.isOfType(AxiomType.RBoxAxiomTypes)) {
+                    p.println("\t\t" + ax.toString());
+                }
+            }
+        }
+        manager.removeOntology(ontology);
     }
 
     private static Set<OWLAxiom> logicalAxioms(Set<OWLAxiom> axioms) {

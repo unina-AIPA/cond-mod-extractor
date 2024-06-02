@@ -33,10 +33,31 @@ public class SignatureGenerator {
     }
 
     private Set<OWLAxiom> selectAxioms(OWLOntology ontology){
+        if (Generals.debug()) {
+            System.err.println("DEBUG selectAxioms, ontology.getAxioms().size() = " + ontology.getAxioms().size());
+            int tboxSize = 0;
+            int aboxSize = 0;
+            for (OWLAxiom ax : ontology.getAxioms()) {
+                System.err.println("DEBUG assioma: " + ax.toString());
+                for (OWLEntity e : ax.getSignature()) {
+                    System.err.println("\tDEBUG oggetto: " + e.getClass().getName() + " vale: " + e.toString());
+                }
+                if (ax.isOfType(AxiomType.TBoxAxiomTypes) || ax.isOfType(AxiomType.RBoxAxiomTypes)) {
+                    tboxSize++;
+                }
+                else if (ax.isOfType(AxiomType.ABoxAxiomTypes)) {
+                    aboxSize++;
+                }
+            }
+            System.err.println("DEBUG TBox size: " + tboxSize + "\nDEBUG ABox size: " + aboxSize);
+        }
         Set<OWLAxiom> axioms = new HashSet<OWLAxiom>();
         for (OWLAxiom ax : ontology.getAxioms())
             if (getRelevantEntitiesInSignature(ax.getSignature()).size() > 1)
                 axioms.add(ax);
+        if (Generals.debug()) {
+            System.err.println("DEBUG selectAxioms, axioms.size() = " + axioms.size());
+        }
         if (axioms.size() > nIterations){
             OWLAxiom[] axiomsIndexing = indexAxioms(axioms);
             axioms.clear();

@@ -2,8 +2,11 @@ package it.unina.dieti;
 
 import org.semanticweb.owlapi.apibinding.OWLManager;
 import org.semanticweb.owlapi.model.OWLOntologyManager;
+import org.semanticweb.owlapi.model.*;
 import java.util.ArrayList;
+import java.util.Set;
 import java.io.FileOutputStream;
+import java.io.PrintStream;
 
 import it.unina.dieti.TestCase;
 import it.unina.dieti.TestCaseRunner;
@@ -22,6 +25,14 @@ public class Tests {
     static String dolceRandomTestLocation = folder + "signatures/dolce_random_test_suite";
     static String dolceGenuineOutputLocation = folder + "reports/DOLCE_GENUINE.txt";
     static String dolceRandomOutputLocation = folder + "reports/DOLCE_RANDOM.txt";
+    static String diagnosticsOutputLocation = folder + "abox_sizes_after_preproc.txt";
+
+    private static boolean compareTestCases(TestCase t1, TestCase t2) {
+        if (!t1.getOntologyPath().equals(t2.getOntologyPath())) return false;
+        if (!t1.getSignatures().equals(t2.getSignatures())) return false;
+        if (t1.withPrism() != t2.withPrism()) return false;
+        return true;
+    }
 
     public static void main(String[] args) {
         if (args.length < 1) {
@@ -33,29 +44,125 @@ public class Tests {
         String mode = args[0];
         OWLOntologyManager manager = OWLManager.createOWLOntologyManager();
 
-        if (mode.equals("GENERATE_SIGNATURES")) {
+        if (mode.equals("MODIFY_RANDOM_SIGNATURE")) {
+            try {
+                String oldDolceRandomSignatureLocation = "/home/francesco/condModExtractor/testing-dir/old-signatures/dolce_random_test_suite";
+                ArrayList<TestCase> oldDolceRandomTests = TestCaseSerialization.readTestSuite(oldDolceRandomSignatureLocation);
+
+                TestGenerator gen = new TestGenerator(manager, nIterations);
+                gen.generate(bioportalGenuineTestLocation, bioportalRandomTestLocation, dolceGenuineTestLocation, dolceRandomTestLocation);
+                ArrayList<TestCase> newDolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
+
+                oldDolceRandomTests.set(6, newDolceRandomTests.get(6));
+                TestCaseSerialization.writeTestSuite(dolceRandomOutputLocation, oldDolceRandomTests);
+            }
+            catch (Exception e) {
+                e.printStackTrace();
+            }
+        }
+        else if (mode.equals("CHECK_SIGNATURES")) {
+            try {
+                String oldDolceGenuineSignatureLocation = "/home/francesco/condModExtractor/testing-dir/old-signatures/dolce_genuine_test_suite";
+                String oldDolceRandomSignatureLocation = "/home/francesco/condModExtractor/testing-dir/old-signatures/dolce_random_test_suite";
+
+                ArrayList<TestCase> oldDolceGenuineTests = TestCaseSerialization.readTestSuite(oldDolceGenuineSignatureLocation);
+                ArrayList<TestCase> newDolceGenuineTests = TestCaseSerialization.readTestSuite(dolceGenuineTestLocation);
+                for (int i = 0; i < oldDolceGenuineTests.size(); i++) {
+                    if (i == 6) {
+                        if (compareTestCases(oldDolceGenuineTests.get(i), newDolceGenuineTests.get(i))) {
+                            System.err.println("ERRORE GRAVE at posizione di cambio: " + i);
+                        }
+                    }
+                    else {
+                        if (!compareTestCases(oldDolceGenuineTests.get(i), newDolceGenuineTests.get(i))) {
+                            System.err.println("ERRORE GRAVE at: " + i);
+                        }
+                    }
+                }
+
+                ArrayList<TestCase> oldDolceRandomTests = TestCaseSerialization.readTestSuite(oldDolceRandomSignatureLocation);
+                ArrayList<TestCase> newDolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
+                System.err.println("old size: " + oldDolceGenuineTests.size() + "\nnew size: " + newDolceRandomTests.size());
+                for (int i = 0; i < oldDolceRandomTests.size(); i++) {
+                    if (i == 6) {
+                        if (compareTestCases(oldDolceRandomTests.get(i), newDolceRandomTests.get(i))) {
+                            System.err.println("ERRORE GRAVE at RANDOM posizione di cambio: " + i);
+                        }
+                    }
+                    else {
+                        if (!compareTestCases(oldDolceRandomTests.get(i), newDolceRandomTests.get(i))) {
+                            System.err.println("ERRORE GRAVE at RANDOM: " + i);
+                        }
+                    }
+                }
+            }
+            catch (Exception e) {
+                e.printStackTrace();
+            }
+        }
+        else if (mode.equals("GENERATE_SIGNATURES")) {
             TestGenerator gen = new TestGenerator(manager, nIterations);
             gen.generate(bioportalGenuineTestLocation, bioportalRandomTestLocation, dolceGenuineTestLocation, dolceRandomTestLocation);
+
+            if (Generals.debug()) {
+                try {
+                    ArrayList<TestCase> genuineTests = TestCaseSerialization.readTestSuite(dolceGenuineTestLocation);
+                    TestCase t = genuineTests.get(0);
+                    System.err.println("Printing generated signatures");
+                    int counter = 0;
+                    for (Set<OWLEntity> signature : t.getSignatures()) {
+                        System.err.println("# signature " + counter);
+                        counter++;
+                        for (OWLEntity e : signature) {
+                            System.err.println("\t\t\t" + e.toString());
+                        }
+                    }
+                }
+                catch (Exception e) {
+                    e.printStackTrace();
+                }
+            }
+        }
+        else if (mode.equals("DIAGNOSTICS_CMOD")) {
+            TestCaseRunner runner = new TestCaseRunner(manager, nThreads);
+            try {
+                PrintStream p = new PrintStream(diagnosticsOutputLocation);
+                p.println("Genuine Diagnostics");
+                ArrayList<TestCase> genuineTests = TestCaseSerialization.readTestSuite(dolceGenuineTestLocation);
+
+                runner.runDiagnosticsPrismWQ(genuineTests.get(6), p);
+                p.flush();
+
+                p.println("\n\nRandom Diagnostics");
+                ArrayList<TestCase> randomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
+                runner.runDiagnosticsPrismWQ(randomTests.get(6), p);
+                p.flush();
+                p.close();
+            }
+            catch (Exception e) {
+                e.printStackTrace();
+            }
         }
         else if (mode.equals("RUN_ALL_TESTS")) {
-            if (args.length < 2) {
-                System.out.println("Expected test suite, which can be one of: BIOPORTAL-GENUINE, BIOPORTAL-RANDOM, DOLCE-GENUINE, DOLCE-RANDOM");
+            if (args.length < 3) {
+                System.out.println("Expected test suite (which can be one of: BIOPORTAL-GENUINE, BIOPORTAL-RANDOM, DOLCE-GENUINE, DOLCE-RANDOM) and extractor index.");
                 return;
             }
             TestCaseRunner runner = new TestCaseRunner(manager, nThreads);
             String testSuite = args[1];
+            int extractorIndex = Integer.parseInt(args[2]);
 
             if (testSuite.equals("BIOPORTAL-GENUINE")) {
-                runTestSet(runner, bioportalGenuineOutputLocation, bioportalGenuineTestLocation);
+                runTestSet(runner, extractorIndex, bioportalGenuineOutputLocation, bioportalGenuineTestLocation);
             }
             else if (testSuite.equals("BIOPORTAL-RANDOM")) {
-                runTestSet(runner, bioportalRandomOutputLocation, bioportalRandomTestLocation);
+                runTestSet(runner, extractorIndex, bioportalRandomOutputLocation, bioportalRandomTestLocation);
             }
             else if (testSuite.equals("DOLCE-GENUINE")) {
-                runTestSet(runner, dolceGenuineOutputLocation, dolceGenuineTestLocation);
+                runTestSet(runner, extractorIndex, dolceGenuineOutputLocation, dolceGenuineTestLocation);
             }
             else if (testSuite.equals("DOLCE-RANDOM")) {
-                runTestSet(runner, dolceRandomOutputLocation, dolceRandomTestLocation);
+                runTestSet(runner, extractorIndex, dolceRandomOutputLocation, dolceRandomTestLocation);
             }
             else {
                 System.out.println("Invalid test suite.");
@@ -63,24 +170,25 @@ public class Tests {
             }
         }
         else if (mode.equals("RUN_ONE_TEST")) {
-            if (args.length < 3) {
-                System.out.println("Expected test suite and test index, where test suite can be one of: BIOPORTAL-GENUINE, BIOPORTAL-RANDOM, DOLCE-GENUINE, DOLCE-RANDOM");
+            if (args.length < 4) {
+                System.out.println("Usage: <test-suite> <test-index> <extractor-index> where test-suite is one of BIOPORTAL-GENUINE, BIOPORTAL-RANDOM, DOLCE-GENUINE, DOLCE-RANDOM");
                 return;
             }
             TestCaseRunner runner = new TestCaseRunner(manager, nThreads);
             String testSuite = args[1];
             int testIndex = Integer.parseInt(args[2]);
+            int extractorIndex = Integer.parseInt(args[3]);
             if (testSuite.equals("BIOPORTAL-GENUINE")) {
-                runTestFromTestSet(runner, bioportalGenuineOutputLocation, bioportalGenuineTestLocation, testIndex);
+                runTestFromTestSet(runner, extractorIndex, bioportalGenuineOutputLocation, bioportalGenuineTestLocation, testIndex);
             }
             else if (testSuite.equals("BIOPORTAL-RANDOM")) {
-                runTestFromTestSet(runner, bioportalRandomOutputLocation, bioportalRandomTestLocation, testIndex);
+                runTestFromTestSet(runner, extractorIndex, bioportalRandomOutputLocation, bioportalRandomTestLocation, testIndex);
             }
             else if (testSuite.equals("DOLCE-GENUINE")) {
-                runTestFromTestSet(runner, dolceGenuineOutputLocation, dolceGenuineTestLocation, testIndex);
+                runTestFromTestSet(runner, extractorIndex, dolceGenuineOutputLocation, dolceGenuineTestLocation, testIndex);
             }
             else if (testSuite.equals("DOLCE-RANDOM")) {
-                runTestFromTestSet(runner, dolceRandomOutputLocation, dolceRandomTestLocation, testIndex);
+                runTestFromTestSet(runner, extractorIndex, dolceRandomOutputLocation, dolceRandomTestLocation, testIndex);
             }
             else {
                 System.out.println("Invalid test suite.");
@@ -93,13 +201,13 @@ public class Tests {
         }
     }
 
-    static void runTestSet(TestCaseRunner runner, String outputLocation, String testSuiteLocation) {
+    static void runTestSet(TestCaseRunner runner, int extractorIndex, String outputLocation, String testSuiteLocation) {
         try {
             FileOutputStream output = new FileOutputStream(outputLocation);
             ArrayList<TestCase> tests = TestCaseSerialization.readTestSuite(testSuiteLocation);
 
             for (TestCase test : tests) {
-                runner.run(test, output);
+                runner.run(test, extractorIndex, output);
             }
             output.flush();
             output.close();
@@ -109,13 +217,13 @@ public class Tests {
         }
     }
 
-    static void runTestFromTestSet(TestCaseRunner runner, String outputLocation, String testSuiteLocation, int index) {
+    static void runTestFromTestSet(TestCaseRunner runner, int extractorIndex, String outputLocation, String testSuiteLocation, int index) {
         try {
             FileOutputStream output = new FileOutputStream(outputLocation, true);
             ArrayList<TestCase> tests = TestCaseSerialization.readTestSuite(testSuiteLocation);
 
             TestCase test = tests.get(index);
-            runner.run(test, output);
+            runner.run(test, extractorIndex, output);
             output.flush();
             output.close();
         }
