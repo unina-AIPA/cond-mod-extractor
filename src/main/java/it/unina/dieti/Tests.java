@@ -5,6 +5,7 @@ import org.semanticweb.owlapi.model.OWLOntologyManager;
 import org.semanticweb.owlapi.model.*;
 import java.util.ArrayList;
 import java.util.Set;
+import java.util.HashSet;
 import java.io.FileOutputStream;
 import java.io.PrintStream;
 
@@ -12,6 +13,24 @@ import it.unina.dieti.TestCase;
 import it.unina.dieti.TestCaseRunner;
 import it.unina.dieti.TestGenerator;
 import it.unina.dieti.TestCaseSerialization;
+
+
+import it.unina.dieti.Extractor;
+import it.unina.dieti.TBSExtractor;
+import it.unina.dieti.CModExtractor;
+import it.unina.dieti.CondModExtractor;
+import it.unina.dieti.PreprocPrisMExtractor;
+import it.unina.dieti.PrisMExtractor;
+import it.unina.dieti.ABoxPreprocessor;
+import it.unina.dieti.StatisticsBuilder;
+
+
+import uk.ac.manchester.cs.owlapi.modularity.SyntacticLocalityModuleExtractor;
+import uk.ac.manchester.cs.owlapi.modularity.ModuleType;
+import uk.ac.ox.cs.prism.PrisM;
+import uk.ac.ox.cs.prism.PrisM.InseparabilityRelation;
+import uk.ac.ox.cs.prism.util.Utility_PrisM;
+
 
 public class Tests {
     static int nIterations = 400;
@@ -43,8 +62,84 @@ public class Tests {
         // Test mode, either GENERATE_SIGNATURES or RUN_EXTRACTORS;
         String mode = args[0];
         OWLOntologyManager manager = OWLManager.createOWLOntologyManager();
+        if (mode.equals("TEST_ABOX")) {
+            try {
+                ArrayList<TestCase> dolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
+                TestCase t = dolceRandomTests.get(6);
+                Extractor ex = new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads);
 
-        if (mode.equals("MODIFY_RANDOM_SIGNATURE")) {
+                OWLOntology ontology = manager.loadOntology(IRI.create(t.getOntologyPath()));
+
+                int goodModulesCount = 0;
+                for (OWLEntity e : ontology.getSignature(true)) {
+                    if (e instanceof OWLObjectProperty || (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing()))) {
+                        if (e instanceof OWLObjectProperty) {
+                            System.err.println("Running over role: " + e.toString());
+                        }
+                        else if (e instanceof OWLClass) {
+                            System.err.println("Running over concept: " + e.toString());
+                        }
+
+                        Set<OWLEntity> signature = new HashSet<>();
+                        signature.add(e);
+                        Set<OWLAxiom> m = ex.runExtractor(manager, ontology, signature);
+                        for (OWLAxiom ax : m) {
+                            if (ax.isOfType(AxiomType.ABoxAxiomTypes)) {
+                                System.err.println("Chi_m over signature: {" + e.toString() + "} produces a ground atom");
+                                goodModulesCount++;
+                                break;
+                            }
+                        }
+                    }
+                }
+                System.err.println("Number of good modules: " + goodModulesCount);
+                manager.removeOntology(ontology);
+            }
+            catch (Exception e) {
+                e.printStackTrace();
+            }
+        } else if (mode.equals("TEST_BONATTI")) {
+            try {
+                ArrayList<TestCase> dolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
+                TestCase t = dolceRandomTests.get(6);
+                Set<OWLEntity> signature = null;
+                for (Set<OWLEntity> sig: t.getSignatures()) {
+                    signature = sig;
+                    break;
+                }
+                ArrayList<Extractor> extractors = new ArrayList<>();
+                extractors.add(new TBSExtractor());
+                extractors.add(new CondModExtractor(new TBSExtractor()));
+                extractors.add(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
+                extractors.add(new CondModExtractor(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads)));
+                extractors.add(new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads));
+
+                OWLOntology ontology = manager.loadOntology(IRI.create(t.getOntologyPath()));
+
+                for (OWLEntity e: signature) {
+                    if(e instanceof OWLNamedIndividual) System.err.println("Individual:" + e.getIRI());
+                    if(e instanceof OWLObjectProperty) System.err.println("Property:" + e.getIRI());
+                    if(e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing())) System.err.println("Class:" + e.getIRI());
+                }
+
+
+                for (Extractor ex : extractors) {
+                    Set<OWLAxiom> m = ex.runExtractor(manager, ontology, signature);
+                    String filename = "/home/francesco/condModExtractor/testing-dir/module-output-" + ex.name() + ".owl";
+                    PrintStream p = new PrintStream(filename);
+                    for (OWLAxiom ax : m) {
+                        p.println(ax.toString());
+                    }
+                    p.flush();
+                    p.close();
+                }
+                manager.removeOntology(ontology);
+            }
+            catch (Exception e) {
+                e.printStackTrace();
+            }
+        }
+        else if (mode.equals("MODIFY_RANDOM_SIGNATURE")) {
             try {
                 String oldDolceRandomSignatureLocation = "/home/francesco/condModExtractor/testing-dir/old-signatures/dolce_random_test_suite";
                 ArrayList<TestCase> oldDolceRandomTests = TestCaseSerialization.readTestSuite(oldDolceRandomSignatureLocation);

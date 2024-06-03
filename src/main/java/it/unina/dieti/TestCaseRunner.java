@@ -108,10 +108,19 @@ public class TestCaseRunner {
                 }
 
                 t0 = System.currentTimeMillis();
-                size = logicalAxioms(extractor.runExtractor(manager, ontology, signature)).size();
+                Set<OWLAxiom> m = extractor.runExtractor(manager, ontology, signature);
+                size = logicalAxioms(m).size();
                 t1 = System.currentTimeMillis();
                 sizeStatistics.addData(size);
                 timeStatistics.addData(t1 - t0);
+
+                if (Generals.debug()) {
+                    for (OWLAxiom ax : m) {
+                        if (ax.isOfType(AxiomType.ABoxAxiomTypes)) {
+                            System.err.println("ATTENZIONE ABOX TROVATA");
+                        }
+                    }
+                }
             } catch (Exception e) {
                 counter--;
                 System.err.println("\nCATCHED EXCEPTION\n");
@@ -196,8 +205,23 @@ public class TestCaseRunner {
             Set<OWLAxiom> m = ex.runExtractor(manager, ontology, signature);
             p.println("\tSignature:");
             p.println("\t\tSize: " + signature.size());
+            p.println("\t\t\tConcepts: ");
             for (OWLEntity symbol : signature) {
-                p.print("\t\t" + symbol.toString() + ", ");
+                if (symbol instanceof OWLClass) {
+                    p.println("\t\t" + symbol.toString());
+                }
+            }
+            p.println("\t\t\tRoles: ");
+            for (OWLEntity symbol : signature) {
+                if (symbol instanceof OWLObjectProperty) {
+                    p.println("\t\t" + symbol.toString());
+                }
+            }
+            p.println("\t\t\tNamed Individuals: ");
+            for (OWLEntity symbol : signature) {
+                if (symbol instanceof OWLNamedIndividual) {
+                    p.println("\t\t" + symbol.toString());
+                }
             }
             p.println("\n\n");
             p.println("\tABox: ");

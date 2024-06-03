@@ -18,7 +18,18 @@ public class CondModExtractor implements Extractor {
         // Add ABoxModule's signature to signature
         Set<OWLEntity> modifiedSignature = new HashSet<>(signature);
         for (OWLAxiom ax : ABoxModule) {
-            modifiedSignature.addAll(ax.getSignature());
+            for (OWLEntity e : ax.getSignature()) {
+                if (!(e instanceof OWLNamedIndividual)) {
+                    if(modifiedSignature.add(e) && Generals.debug()) {
+                        System.err.println("Added entity `" + e.toString() + "` to signature");
+                    }
+                }
+            }
+        }
+
+        if (Generals.debug()) {
+            System.err.println("SIGNATURE SIZE BEFORE PREPROC: " + signature.size());
+            System.err.println("SIGNATURE SIZE AFTER PREPROC: " + modifiedSignature.size());
         }
 
         Set<OWLAxiom> intensionalPart = ontology.getTBoxAxioms(true);

@@ -34,6 +34,9 @@ public class ABoxPreprocessor {
             }
             tmp.clear();
         } while (keepGoing);
+        if (Generals.debug()) {
+            System.err.println("ABOX SIZE AFTER PREPROCESSING: " + ABoxModule.size());
+        }
         return ABoxModule;
     }
 }
