@@ -62,37 +62,134 @@ public class Tests {
         // Test mode, either GENERATE_SIGNATURES or RUN_EXTRACTORS;
         String mode = args[0];
         OWLOntologyManager manager = OWLManager.createOWLOntologyManager();
-        if (mode.equals("TEST_ABOX")) {
+
+        if (mode.equals("PRINT_SIGNATURE_STATS")) {
             try {
+                ArrayList<TestCase> dolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
+                TestCase t = dolceRandomTests.get(6);
+
+                OWLOntology ontology = manager.loadOntology(IRI.create(t.getOntologyPath()));
+                Set<OWLAxiom> abox = ontology.getABoxAxioms(true);
+                Set<OWLEntity> aboxPreds = new HashSet<>();
+                for (OWLAxiom ax : abox) {
+                    for (OWLEntity e : ax.getSignature()) {
+                        if (e instanceof OWLObjectProperty || (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing()))) {
+                            aboxPreds.add(e);
+                        }
+                    }
+                }
+
+                for (Set<OWLEntity> sig : t.getSignatures()) {
+                    sig.retainAll(aboxPreds);
+                    if (sig.size() > 0) {
+                        System.err.println("TROVATA INTERSEZIONE");
+                    }
+                }
+                manager.removeOntology(ontology);
+            }
+            catch (Exception e) {
+                e.printStackTrace();
+            }
+        }
+        else if (mode.equals("TEST_ABOX")) {
+            if (args.length < 2) {
+                System.out.println("Expected index");
+                return;
+            }
+            try {
+                int cycleCount = Integer.parseInt(args[1]);
+                final int PERIOD_BEFORE_CLEANUP = 500;
+                int counterBeforeDeath = PERIOD_BEFORE_CLEANUP;
                 ArrayList<TestCase> dolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
                 TestCase t = dolceRandomTests.get(6);
                 Extractor ex = new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads);
 
                 OWLOntology ontology = manager.loadOntology(IRI.create(t.getOntologyPath()));
 
-                int goodModulesCount = 0;
-                for (OWLEntity e : ontology.getSignature(true)) {
-                    if (e instanceof OWLObjectProperty || (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing()))) {
-                        if (e instanceof OWLObjectProperty) {
-                            System.err.println("Running over role: " + e.toString());
-                        }
-                        else if (e instanceof OWLClass) {
-                            System.err.println("Running over concept: " + e.toString());
-                        }
+                Set<OWLAxiom> tbox = ontology.getTBoxAxioms(true);
+                tbox.addAll(ontology.getRBoxAxioms(true));
+                Set<OWLAxiom> abox = ontology.getABoxAxioms(true);
 
-                        Set<OWLEntity> signature = new HashSet<>();
-                        signature.add(e);
-                        Set<OWLAxiom> m = ex.runExtractor(manager, ontology, signature);
-                        for (OWLAxiom ax : m) {
-                            if (ax.isOfType(AxiomType.ABoxAxiomTypes)) {
-                                System.err.println("Chi_m over signature: {" + e.toString() + "} produces a ground atom");
-                                goodModulesCount++;
-                                break;
-                            }
+                System.err.println("TBox size: " + tbox.size());
+                System.err.println("ABox size: " + abox.size());
+
+                Set<OWLEntity> tboxPreds = new HashSet<>();
+                Set<OWLEntity> aboxPreds = new HashSet<>();
+                for (OWLAxiom ax : tbox) {
+                    for (OWLEntity e : ax.getSignature()) {
+                        if (e instanceof OWLObjectProperty || (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing()))) {
+                            tboxPreds.add(e);
                         }
                     }
                 }
-                System.err.println("Number of good modules: " + goodModulesCount);
+                for (OWLAxiom ax : abox) {
+                    for (OWLEntity e : ax.getSignature()) {
+                        if (e instanceof OWLObjectProperty || (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing()))) {
+                            aboxPreds.add(e);
+                        }
+                    }
+                }
+
+                System.err.println("# predicates in TBox sig: " + tboxPreds.size());
+                System.err.println("# predicates in ABox sig: " + aboxPreds.size());
+
+                System.err.println("ABox predicates: ");
+
+                for (OWLEntity e : aboxPreds) {
+                    System.err.println("\t" + e.toString());
+                }
+
+                tbox.retainAll(abox);
+                System.err.println("Final size: " + tbox.size());
+
+                if (true) return;
+
+                Set<OWLEntity> sig = new HashSet<>(ontology.getSignature());
+
+                int goodModulesCount = 0;
+                int modulesCount = 0;
+                int i = 0;
+                Set<OWLEntity> relevantSig = new HashSet<>();
+                for (OWLEntity e : sig) {
+                    if (e instanceof OWLObjectProperty || (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing()))) {
+                        relevantSig.add(e);
+                    }
+                }
+                System.err.println("Relevant sig size: " + relevantSig.size());
+                for (OWLEntity e : relevantSig) {
+                    if (i < PERIOD_BEFORE_CLEANUP * cycleCount) {
+                        i++;
+                        continue;
+                    }
+                    if (counterBeforeDeath <= 0) {
+                        break;
+                    }
+
+                    i++;
+                    counterBeforeDeath--;
+
+                    if (e instanceof OWLObjectProperty) {
+                        System.err.println("Running over role: " + e.toString());
+                    }
+                    else if (e instanceof OWLClass) {
+                        System.err.println("Running over concept: " + e.toString());
+                    }
+
+                    Set<OWLEntity> signature = new HashSet<>();
+                    signature.add(e);
+                    PrisM prisMextractor = new PrisM(ontology, InseparabilityRelation.MODEL_INSEPARABILITY, nThreads);
+                    Set<OWLAxiom> m = prisMextractor.extract(signature);
+                    prisMextractor.finishDisposal();
+                    modulesCount++;
+                    for (OWLAxiom ax : m) {
+                        if (ax.isOfType(AxiomType.ABoxAxiomTypes)) {
+                            System.err.println("Chi_m over signature: {" + e.toString() + "} produces a ground atom");
+                            goodModulesCount++;
+                            break;
+                        }
+                    }
+                }
+                System.err.println("Number of good modules: " + goodModulesCount + "over a total of: " + modulesCount);
                 manager.removeOntology(ontology);
             }
             catch (Exception e) {
@@ -102,11 +199,19 @@ public class Tests {
             try {
                 ArrayList<TestCase> dolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
                 TestCase t = dolceRandomTests.get(6);
-                Set<OWLEntity> signature = null;
+/*                Set<OWLEntity> signature = null;
                 for (Set<OWLEntity> sig: t.getSignatures()) {
                     signature = sig;
                     break;
                 }
+*/
+                OWLDataFactory factory = OWLManager.getOWLDataFactory();
+                Set<OWLEntity> signature = new HashSet<>();
+                OWLEntity e1 = factory.getOWLClass(IRI.create("file:///home/francesco/condModExtractor/testing-dir/ontologia-prova.owl#A"));
+                signature.add(e1);
+                OWLEntity e2 = factory.getOWLNamedIndividual(IRI.create("file:///home/francesco/condModExtractor/testing-dir/ontologia-prova.owl#c"));
+                signature.add(e2);
+
                 ArrayList<Extractor> extractors = new ArrayList<>();
                 extractors.add(new TBSExtractor());
                 extractors.add(new CondModExtractor(new TBSExtractor()));
@@ -114,7 +219,8 @@ public class Tests {
                 extractors.add(new CondModExtractor(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads)));
                 extractors.add(new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads));
 
-                OWLOntology ontology = manager.loadOntology(IRI.create(t.getOntologyPath()));
+                //OWLOntology ontology = manager.loadOntology(IRI.create(t.getOntologyPath()));
+                OWLOntology ontology = manager.loadOntology(IRI.create("file:///home/francesco/condModExtractor/testing-dir/ontologia-prova.owl"));
 
                 for (OWLEntity e: signature) {
                     if(e instanceof OWLNamedIndividual) System.err.println("Individual:" + e.getIRI());
