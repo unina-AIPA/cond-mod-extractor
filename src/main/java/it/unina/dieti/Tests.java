@@ -53,6 +53,66 @@ public class Tests {
         return true;
     }
 
+    private static void extractDiagnostics(OWLOntologyManager manager, TestCase test, PrintStream p) throws OWLOntologyCreationException {
+        p.println("Statistics for ontology: " + test.getOntologyPath());
+
+        OWLOntology ontology = manager.loadOntology(IRI.create(test.getOntologyPath()));
+
+        p.println("\tOntology statistics:");
+        long tboxAxiomsCount = ontology.getTBoxAxioms(true).size();
+        long rboxAxiomsCount = ontology.getRBoxAxioms(true).size();
+        long aboxAxiomsCount = ontology.getABoxAxioms(true).size();
+        p.println("\tTBox axioms: " + tboxAxiomsCount);
+        p.println("\tRBox axioms: " + rboxAxiomsCount);
+        p.println("\tABox axioms: " + aboxAxiomsCount);
+
+        long conceptCount = 0;
+        long roleCount = 0;
+        long individualCount = 0;
+
+        for (OWLEntity e : ontology.getSignature()) {
+                if (e instanceof OWLNamedIndividual) individualCount++;
+                if (e instanceof OWLObjectProperty) roleCount++;
+                if (e instanceof OWLDataProperty) roleCount++;
+                if (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing())) conceptCount++;
+        }
+        p.println("\tConcept count: " + conceptCount);
+        p.println("\tRole count: " + roleCount);
+        p.println("\tIndividual count: " + individualCount);
+
+        StatisticsBuilder sigLen = new StatisticsBuilder();
+        StatisticsBuilder sigConcepts = new StatisticsBuilder();
+        StatisticsBuilder sigRoles = new StatisticsBuilder();
+        StatisticsBuilder sigIndividuals = new StatisticsBuilder();
+        StatisticsBuilder preprocABoxSize = new StatisticsBuilder();
+
+        for (Set<OWLEntity> signature: test.getSignatures()) {
+            sigLen.addData(signature.size());
+            conceptCount = 0;
+            roleCount = 0;
+            individualCount = 0;
+            for (OWLEntity e : signature) {
+                if (e instanceof OWLNamedIndividual) individualCount++;
+                if (e instanceof OWLObjectProperty) roleCount++;
+                if (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing())) conceptCount++;
+            }
+            sigConcepts.addData(conceptCount);
+            sigRoles.addData(roleCount);
+            sigIndividuals.addData(individualCount);
+
+            preprocABoxSize.addData(ABoxPreprocessor.preprocessABox(ontology, signature).size());
+        }
+
+        p.println("\tTest signature statistics:");
+        p.println("\t\tSignature length: " + sigLen.computeStatistics().toString());
+        p.println("\t\tConcepts in signature: " + sigConcepts.computeStatistics().toString());
+        p.println("\t\tRoles in signature: " + sigRoles.computeStatistics().toString());
+        p.println("\t\tIndividuals in signature: " + sigIndividuals.computeStatistics().toString());
+        p.println("\t\tPreprocessed ABox size: " + preprocABoxSize.computeStatistics().toString());
+
+        manager.removeOntology(ontology);
+    }
+
     public static void main(String[] args) {
         if (args.length < 1) {
             System.out.println("Expected mode.");
@@ -63,29 +123,22 @@ public class Tests {
         String mode = args[0];
         OWLOntologyManager manager = OWLManager.createOWLOntologyManager();
 
-        if (mode.equals("PRINT_SIGNATURE_STATS")) {
+        if (mode.equals("PRINT_STATS")) {
             try {
-                ArrayList<TestCase> dolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
-                TestCase t = dolceRandomTests.get(6);
+                ArrayList<TestCase> bioportalGenuineTests = TestCaseSerialization.readTestSuite(bioportalGenuineTestLocation);
+                ArrayList<TestCase> bioportalRandomTests = TestCaseSerialization.readTestSuite(bioportalRandomTestLocation);
 
-                OWLOntology ontology = manager.loadOntology(IRI.create(t.getOntologyPath()));
-                Set<OWLAxiom> abox = ontology.getABoxAxioms(true);
-                Set<OWLEntity> aboxPreds = new HashSet<>();
-                for (OWLAxiom ax : abox) {
-                    for (OWLEntity e : ax.getSignature()) {
-                        if (e instanceof OWLObjectProperty || (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing()))) {
-                            aboxPreds.add(e);
-                        }
-                    }
+                System.out.println("GENUINE SIGNATURES");
+
+                for (TestCase t : bioportalGenuineTests) {
+                    extractDiagnostics(manager, t, System.out);
                 }
 
-                for (Set<OWLEntity> sig : t.getSignatures()) {
-                    sig.retainAll(aboxPreds);
-                    if (sig.size() > 0) {
-                        System.err.println("TROVATA INTERSEZIONE");
-                    }
+                System.out.println("RANDOM SIGNATURES");
+
+                for (TestCase t : bioportalRandomTests) {
+                    extractDiagnostics(manager, t, System.out);
                 }
-                manager.removeOntology(ontology);
             }
             catch (Exception e) {
                 e.printStackTrace();
@@ -240,6 +293,24 @@ public class Tests {
                     p.close();
                 }
                 manager.removeOntology(ontology);
+            }
+            catch (Exception e) {
+                e.printStackTrace();
+            }
+        }
+        else if (mode.equals("MODIFY_GENUINE_SIGNATURES")) {
+            try {
+                ArrayList<TestCase> genuineTests = TestCaseSerialization.readTestSuite(dolceGenuineTestLocation);
+                int counter = 0;
+                ArrayList<TestCase> newTests = new ArrayList<>();
+                for (TestCase t : genuineTests) {
+                    if (!(counter == 7 || counter == 8)) newTests.add(t);
+                    counter++;
+                }
+                for (TestCase t : newTests) {
+                    System.err.println(t.getOntologyPath());
+                }
+                TestCaseSerialization.writeTestSuite(dolceGenuineTestLocation, newTests);
             }
             catch (Exception e) {
                 e.printStackTrace();

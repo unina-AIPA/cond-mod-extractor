@@ -113,14 +113,6 @@ public class TestCaseRunner {
                 t1 = System.currentTimeMillis();
                 sizeStatistics.addData(size);
                 timeStatistics.addData(t1 - t0);
-
-                if (Generals.debug()) {
-                    for (OWLAxiom ax : m) {
-                        if (ax.isOfType(AxiomType.ABoxAxiomTypes)) {
-                            System.err.println("ATTENZIONE ABOX TROVATA");
-                        }
-                    }
-                }
             } catch (Exception e) {
                 counter--;
                 System.err.println("\nCATCHED EXCEPTION\n");
