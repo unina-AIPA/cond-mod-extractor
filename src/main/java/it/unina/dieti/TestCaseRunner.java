@@ -3,6 +3,7 @@ package it.unina.dieti;
 import org.semanticweb.owlapi.apibinding.OWLManager;
 import org.semanticweb.owlapi.model.*;
 import org.semanticweb.owlapi.model.IRI;
+import uk.ac.manchester.cs.owlapi.modularity.ModuleType;
 
 import java.util.Collection;
 
@@ -11,7 +12,7 @@ import java.util.Iterator;
 
 import uk.ac.ox.cs.prism.PrisM.InseparabilityRelation;
 import it.unina.dieti.Extractor;
-import it.unina.dieti.TBSExtractor;
+import it.unina.dieti.OWLAPIExtractor;
 import it.unina.dieti.CModExtractor;
 import it.unina.dieti.CondModExtractor;
 import it.unina.dieti.PreprocPrisMExtractor;
@@ -28,27 +29,29 @@ import it.unina.dieti.StatisticsBuilder;
 
 public class TestCaseRunner {
     ArrayList<Extractor> extractors;
-    OWLOntologyManager manager;
+    OWLOntologyManager globalManager;
     int nThreads;
 
 
-    public TestCaseRunner(OWLOntologyManager manager, int nThreads) {
-        this.manager = manager;
+    public TestCaseRunner(OWLOntologyManager globalManager, int nThreads) {
+        this.globalManager = globalManager;
         this.nThreads = nThreads;
         this.extractors = new ArrayList<>();
-        extractors.add(new TBSExtractor());
+        extractors.add(new OWLAPIExtractor(ModuleType.STAR));
         extractors.add(new CModExtractor());
-        extractors.add(new CondModExtractor(new TBSExtractor()));
+        extractors.add(new CondModExtractor(new OWLAPIExtractor(ModuleType.STAR)));
         extractors.add(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
         extractors.add(new PreprocPrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
         extractors.add(new CondModExtractor(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads)));
         extractors.add(new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads));
+        extractors.add(new OWLAPIExtractor(ModuleType.BOT));
+        extractors.add(new CondModExtractor(new OWLAPIExtractor(ModuleType.BOT)));
     }
 
     private void runExtractor(TestCase testDef, OutputStream out, Extractor extractor) throws OWLOntologyCreationException {
         if (extractors.isEmpty()) return;
 
-        OWLOntology ontology = manager.loadOntology(IRI.create(testDef.getOntologyPath()));
+        //OWLOntology ontology = manager.loadOntology(IRI.create(testDef.getOntologyPath()));
         int counter = 0;
 
         StatisticsBuilder sizeStatistics = new StatisticsBuilder();
@@ -77,7 +80,18 @@ public class TestCaseRunner {
             System.err.println("Extractor " + extractor.name() + ". Running test case for ontology: " + testDef.getOntologyPath());
         }
 
+        OWLOntologyManager manager = null;
+        OWLOntology ontology = null;
         for (Set<OWLEntity> signature: testDef.getSignatures()){
+           // Recreate ontology manager to avoid memory leaks with module extractors
+            if (manager != null) {
+                manager.removeOntology(ontology);
+                ontology = null;
+                manager = null;
+            }
+            manager = OWLManager.createOWLOntologyManager();
+            ontology = manager.loadOntology(IRI.create(testDef.getOntologyPath()));
+
             if(Generals.debug()){
                 System.err.println("# run number "+ counter++);
                 for (OWLEntity e: signature) {
@@ -120,7 +134,7 @@ public class TestCaseRunner {
                 e.printStackTrace();
             }
         }
-        manager.removeOntology(ontology);
+        //manager.removeOntology(ontology);
 
         if (Generals.debug()) {
             System.err.println("Printing statistics");
@@ -186,7 +200,7 @@ public class TestCaseRunner {
     }*/
 
     public void runDiagnosticsPrismWQ(TestCase testDef, PrintStream p) throws OWLOntologyCreationException {
-        OWLOntology ontology = manager.loadOntology(IRI.create(testDef.getOntologyPath()));
+        OWLOntology ontology = globalManager.loadOntology(IRI.create(testDef.getOntologyPath()));
         p.println("Statistics for ontology: " + testDef.getOntologyPath());
         Extractor ex = new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads);
         int counter = 0;
@@ -194,7 +208,7 @@ public class TestCaseRunner {
             counter++;
             if (counter > 10) break;
 
-            Set<OWLAxiom> m = ex.runExtractor(manager, ontology, signature);
+            Set<OWLAxiom> m = ex.runExtractor(globalManager, ontology, signature);
             p.println("\tSignature:");
             p.println("\t\tSize: " + signature.size());
             p.println("\t\t\tConcepts: ");
@@ -229,7 +243,7 @@ public class TestCaseRunner {
                 }
             }
         }
-        manager.removeOntology(ontology);
+        globalManager.removeOntology(ontology);
     }
 
     private static Set<OWLAxiom> logicalAxioms(Set<OWLAxiom> axioms) {

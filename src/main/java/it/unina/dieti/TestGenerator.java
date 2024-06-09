@@ -37,7 +37,7 @@ public class TestGenerator {
             "14-pdo_cas.plant-diversity-ontology.1.owl.xml",
             "15-cu-vo.venom-ontology.1.owl.xml",
             "16-ncit.national-cancer-institute-thesaurus.47.owl.xml",
-            "17-biomodels.biomodels-ontology.3.owl.xml"
+            "17-biomodels.biomodels-ontology.3-no-blanks.owl.xml"
         };
         generateTests(g, bioportalFolder, bioportalOntologies, bioportalGenuineTestOutput, bioportalRandomTestOutput, false);
 

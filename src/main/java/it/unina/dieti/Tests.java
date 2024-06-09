@@ -16,7 +16,7 @@ import it.unina.dieti.TestCaseSerialization;
 
 
 import it.unina.dieti.Extractor;
-import it.unina.dieti.TBSExtractor;
+import it.unina.dieti.OWLAPIExtractor;
 import it.unina.dieti.CModExtractor;
 import it.unina.dieti.CondModExtractor;
 import it.unina.dieti.PreprocPrisMExtractor;
@@ -64,6 +64,7 @@ public class Tests {
         long aboxAxiomsCount = ontology.getABoxAxioms(true).size();
         p.println("\tTBox axioms: " + tboxAxiomsCount);
         p.println("\tRBox axioms: " + rboxAxiomsCount);
+        p.println("\tTBox + RBox axioms: " + (tboxAxiomsCount + rboxAxiomsCount));
         p.println("\tABox axioms: " + aboxAxiomsCount);
 
         long conceptCount = 0;
@@ -85,6 +86,11 @@ public class Tests {
         StatisticsBuilder sigRoles = new StatisticsBuilder();
         StatisticsBuilder sigIndividuals = new StatisticsBuilder();
         StatisticsBuilder preprocABoxSize = new StatisticsBuilder();
+        StatisticsBuilder preprocABoxTime = new StatisticsBuilder();
+
+        long t0 = 0;
+        long t1 = 0;
+        long aboxSize = 0;
 
         for (Set<OWLEntity> signature: test.getSignatures()) {
             sigLen.addData(signature.size());
@@ -94,13 +100,17 @@ public class Tests {
             for (OWLEntity e : signature) {
                 if (e instanceof OWLNamedIndividual) individualCount++;
                 if (e instanceof OWLObjectProperty) roleCount++;
+                if (e instanceof OWLDataProperty) roleCount++;
                 if (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing())) conceptCount++;
             }
             sigConcepts.addData(conceptCount);
             sigRoles.addData(roleCount);
             sigIndividuals.addData(individualCount);
-
-            preprocABoxSize.addData(ABoxPreprocessor.preprocessABox(ontology, signature).size());
+            t0 = System.currentTimeMillis();
+            aboxSize = ABoxPreprocessor.preprocessABox(ontology, signature).size();
+            t1 = System.currentTimeMillis();
+            preprocABoxSize.addData(aboxSize);
+            preprocABoxTime.addData(t1 - t0);
         }
 
         p.println("\tTest signature statistics:");
@@ -109,6 +119,7 @@ public class Tests {
         p.println("\t\tRoles in signature: " + sigRoles.computeStatistics().toString());
         p.println("\t\tIndividuals in signature: " + sigIndividuals.computeStatistics().toString());
         p.println("\t\tPreprocessed ABox size: " + preprocABoxSize.computeStatistics().toString());
+        p.println("\t\tPreprocessed ABox time: " + preprocABoxTime.computeStatistics().toString());
 
         manager.removeOntology(ontology);
     }
@@ -127,18 +138,33 @@ public class Tests {
             try {
                 ArrayList<TestCase> bioportalGenuineTests = TestCaseSerialization.readTestSuite(bioportalGenuineTestLocation);
                 ArrayList<TestCase> bioportalRandomTests = TestCaseSerialization.readTestSuite(bioportalRandomTestLocation);
+                ArrayList<TestCase> dolceGenuineTests = TestCaseSerialization.readTestSuite(dolceGenuineTestLocation);
+                ArrayList<TestCase> dolceRandomTests = TestCaseSerialization.readTestSuite(dolceRandomTestLocation);
 
-                System.out.println("GENUINE SIGNATURES");
+                System.out.println("BIOPORTAL GENUINE SIGNATURES");
 
                 for (TestCase t : bioportalGenuineTests) {
                     extractDiagnostics(manager, t, System.out);
                 }
 
-                System.out.println("RANDOM SIGNATURES");
+                System.out.println("BIOPORTAL RANDOM SIGNATURES");
 
                 for (TestCase t : bioportalRandomTests) {
                     extractDiagnostics(manager, t, System.out);
                 }
+
+                System.out.println("DOLCE GENUINE SIGNATURES");
+
+                for (TestCase t : dolceGenuineTests) {
+                    extractDiagnostics(manager, t, System.out);
+                }
+
+                System.out.println("DOLCE RANDOM SIGNATURES");
+
+                for (TestCase t : dolceRandomTests) {
+                    extractDiagnostics(manager, t, System.out);
+                }
+
             }
             catch (Exception e) {
                 e.printStackTrace();
@@ -266,8 +292,8 @@ public class Tests {
                 signature.add(e2);
 
                 ArrayList<Extractor> extractors = new ArrayList<>();
-                extractors.add(new TBSExtractor());
-                extractors.add(new CondModExtractor(new TBSExtractor()));
+                extractors.add(new OWLAPIExtractor(ModuleType.STAR));
+                extractors.add(new CondModExtractor(new OWLAPIExtractor(ModuleType.STAR)));
                 extractors.add(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads));
                 extractors.add(new CondModExtractor(new PrisMExtractor(InseparabilityRelation.MODEL_INSEPARABILITY, nThreads)));
                 extractors.add(new PrisMExtractor(InseparabilityRelation.WEAK_QUERY_INSEPARABILITY, nThreads));
