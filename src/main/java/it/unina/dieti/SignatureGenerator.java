@@ -2,6 +2,7 @@ package it.unina.dieti;
 
 import org.semanticweb.owlapi.apibinding.OWLManager;
 import org.semanticweb.owlapi.model.*;
+import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Set;
 import java.util.Random;
@@ -114,22 +115,49 @@ public class SignatureGenerator {
 
 
     public Set<Set<OWLEntity>> generateGenuineSignature(OWLOntology ontology) {
-        Set<Set<OWLEntity>> signatures = new HashSet<>();
-        Set<OWLAxiom> axioms = selectAxioms(ontology);
+        Set<Set<OWLEntity>> signatures = null;
+        Set<OWLAxiom> axioms = ontology.getAxioms();
 
-        for (OWLAxiom ax : axioms) {
-            Set<OWLEntity> signature = getRelevantEntitiesInSignature(
-                    ax.getSignature());
-            if(Generals.debug()){
+        // Cluster axioms so that each cluster has at least 2 relevant entities in the signature
+        Set<Set<OWLEntity>> axiomGroups = new HashSet<>();
+        Set<OWLEntity> currCluster = new HashSet<>();
+        for (OWLAxiom ax : ontology.getAxioms()) {
+            if (currCluster.size() > 1) {
+                axiomGroups.add(currCluster);
+                currCluster = new HashSet<>();
+            }
+            currCluster.addAll(getRelevantEntitiesInSignature(ax.getSignature()));
+        }
+
+        if (axiomGroups.size() > nIterations) {
+            Set<Set<OWLEntity>> selectedSigs = new HashSet<>();
+            ArrayList<Set<OWLEntity>> sigIndexing = new ArrayList<>(axiomGroups);
+            Random r = new Random();
+            int counter = 0;
+            while (counter < nIterations){
+                int i = r.nextInt(sigIndexing.size());
+                Set<OWLEntity> sig = sigIndexing.get(i);
+                if (sig != null){
+                    selectedSigs.add(sig);
+                    sigIndexing.set(i, null);
+                    counter++;
+                }
+            }
+            signatures = selectedSigs;
+        } else {
+            signatures = axiomGroups;
+        }
+
+        if(Generals.debug()) {
+            for (Set<OWLEntity> sig: signatures) {
                 System.err.println("Selected signature: ");
-                for (OWLEntity e : signature) {
+                for (OWLEntity e : sig) {
                     if (e instanceof OWLNamedIndividual) System.err.println("Individual:" + e.getIRI());
                     if (e instanceof OWLObjectProperty) System.err.println("Property:" + e.getIRI());
                     if (e instanceof OWLClass && (!((OWLClass) e).isOWLThing()) && (!((OWLClass) e).isOWLNothing()))
                         System.err.println("Class:" + e.getIRI());
                 }
             }
-            signatures.add(signature);
         }
 
         return signatures;
