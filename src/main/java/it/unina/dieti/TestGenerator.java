@@ -5,6 +5,7 @@ import org.semanticweb.owlapi.model.*;
 
 import java.util.Set;
 import java.util.ArrayList;
+import java.io.InputStream;
 
 // Generate test cases to execute
 public class TestGenerator {
@@ -19,7 +20,7 @@ public class TestGenerator {
     public void generate(String bioportalGenuineTestOutput, String bioportalRandomTestOutput, String dolceGenuineTestOutput, String dolceRandomTestOutput) {
         SignatureGenerator g = new SignatureGenerator(nIterations);
 
-        String bioportalFolder = "file:///home/francesco/condModExtractor/testOntologies_BioPortal/";
+        String bioportalFolder = "/testOntologies_BioPortal/";
         String[] bioportalOntologies = new String[]{
             "1-insecth.insecth.3.owl.xml",
             "2-admin.nurse-administrator.1.owl.xml",
@@ -41,7 +42,7 @@ public class TestGenerator {
         };
         generateTests(g, bioportalFolder, bioportalOntologies, bioportalGenuineTestOutput, bioportalRandomTestOutput, false);
 
-        String dolceFolder = "file:///home/francesco/condModExtractor/testOntologies_PrisM_jair2015/";
+        String dolceFolder = "/testOntologies_PrisM_jair2015/";
         String[] dolceOntologies = new String[] {
             "00001_normalised4PrisM.owl",
             "00024_normalised4PrisM.owl",
@@ -66,16 +67,17 @@ public class TestGenerator {
                 if (Generals.debug()) {
                     System.err.println("Generating signature for ontology: " + folder + ontology);
                 }
-                OWLOntology ont = manager.loadOntology(IRI.create(folder + ontology));
+                InputStream ontologyDocument = getClass().getResourceAsStream(folder + ontology);
+                OWLOntology ont = manager.loadOntologyFromOntologyDocument(ontologyDocument);
                 Set<Set<OWLEntity>> genuineSignatures = g.generateGenuineSignature(ont);
                 Set<Set<OWLEntity>> randomSignatures = g.generateRandomSignature(ont);
                 genuineTests.add(new TestCase(folder + ontology, genuineSignatures, withPrism));
                 randomTests.add(new TestCase(folder + ontology, randomSignatures, withPrism));
                 manager.removeOntology(ont);
+                ontologyDocument.close();
             }
             it.unina.dieti.TestCaseSerialization.writeTestSuite(genuineTestOutput, genuineTests);
             it.unina.dieti.TestCaseSerialization.writeTestSuite(randomTestOutput, randomTests);
-
         }
         catch (Exception e) {
             e.printStackTrace();

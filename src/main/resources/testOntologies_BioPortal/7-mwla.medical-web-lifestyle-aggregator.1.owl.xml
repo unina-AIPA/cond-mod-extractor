@@ -1,0 +1,1922 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://carre.kmi.open.ac.uk/ontology/lifestyle.owl"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://carre.kmi.open.ac.uk/ontology/lifestyle.owl"
+     versionIRI="http://carre.kmi.open.ac.uk/ontology/lifestyle.owl/1.0.0">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#internet_and_telecom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#health"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#connection"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#water_sports"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#addictions"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#math"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#sports"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#gardening"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_date"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_provided_by"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#drugs_and_therapy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#fish_and_aquaria"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#makes_and_models"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#mens_health"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#tourism"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#beverages"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#book_retailers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#universities_and_colleges"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#mobile_developers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#catering"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#weight_loss"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#humor"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#gay,_lesbian,_and_bisexual"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#education"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#has_weight_value"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#home_and_garden"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#online"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#directories"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#roads_and_highways"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#sports_news"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#scouting"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#weddings"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#metals_and_mining"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#instruments_and_supplies"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#weather"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#soccer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#antiques"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#antiques_and_collectibles"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#business_services"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#folklore"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#restaurants_and_delivery"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#pets"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#e_commerce"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#children"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#products_and_shopping"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#philosophy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#bingo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#volleyball"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#winter_sports"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#food_and_drink"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#financial_management"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#tennis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#human_resources"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#boxing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#pharmacy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#provider"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#reproductive_health"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#people_and_society"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#equestrian"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#flowers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#nursery_and_playroom"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#pets_and_animals"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#sports"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#jobs_and_employment"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#social_sciences"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#date"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#fantasy_sports"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#computer_security"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#accounting"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#customer_service"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#camps"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#weapons"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#climbing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#animation_and_comics"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#movies"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#crafts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#autos_and_vehicles"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#conditions_and_diseases"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#animal_products_and_service"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#baseball"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#general_merchandise"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#martial_arts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#finance"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#user"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#beauty_and_fitness"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#home_and_garden"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#classifieds"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#agriculture_and_forestry"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#history"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#government"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#senior_health"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#rugby"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#news_and_media"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_connection"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#immigration_and_visas"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#banking"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#aviation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#awards"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#car_buying"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#cosmetics"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#magazines_and_e_zines"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#search_engine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#genealogy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#theme_parks"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#board_and_card_games"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#networking"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#horses"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#libraries_and_museums"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#diagnostic_tests"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#skin_care"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#miniatures"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#birds"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#lottery"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#relationships_and_dating"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#arts_and_entertainment"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#fashion_and_modeling"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#credit,_loans_and_mortgages"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#puzzles_and_brainteasers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#medical_equipment_and_sensors"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#graphics_and_multimedia_tools"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://carre.kmi.open.ac.uk/providers/facebook"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://carre.kmi.open.ac.uk/providers/web_queries"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#fishing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#poker"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#publishing_and_printing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#educational_resources"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#biology"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#education_and_resources"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#nudism"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#celebrities_and_entertainment_news"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#books_and_literature"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#games"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#software"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#coupons"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#hair"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#motorsports"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#basketball"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#aerospace_and_defence"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#dentistry"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#crime_and_prosecution"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#death"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#jewelry"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#casinos"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#running"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#motorcycles"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#regulation_and_organizations"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#intention"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#email"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#chats_and_forums"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#moving_and_relocating"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#web_design"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#e_books"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#web_hosting"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#grants_and_scholarships"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#recreation_and_hobbies"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#medicine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#car_rentals"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#has_date_value"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#music"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#chemicals"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#science"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#career_and_education"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#transportation_and_logistics"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#consumer_electronics"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#associations"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#adult"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#industrial_goods_and_services"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#roleplaying"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#football"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#dictionaries_and_encyclopedias"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#construction_and_maintenance"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#chemistry"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#wholesale_trade"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#alternative_and_natural_medicine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#disabled_and_special_needs"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#business_and_industry"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#video_games"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ethnic_and_regional"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#models"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#publications"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#college_and_university_press"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#boating"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#shopping"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ask_an_expert"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#reference"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#religion_and_spirituality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#gambling"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#extreme_sports"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#engineering_and_technology"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#investing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#nutrition"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#golf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#guides_and_reviews"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#airlines_and_airports"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_intention"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#computer_hardware"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#exercise_and_physical_activity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#collecting"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#auctions"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#law"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#archives"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#law_and_government"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#accommodation_and_hotels"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#holidays"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#file_sharing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#mental_health"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#visual_arts_and_design"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#music_and_audio"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#agriculture"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#dietary_supplements"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#weight"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#clothing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#maps"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#business_news"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#cooking_and_recipes"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#philanthropy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#cycling_and_biking"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#interior_decor"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#telecommunications"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#bodyart"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#automotive_industry"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#outdoors"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#physics"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#vegetarian_and_vegan"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#environment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#measurement"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_weight"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://carre.kmi.open.ac.uk/providers/twitter"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#beauty"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#architecture"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#social_network"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#fitness"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#healthcare_industry"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#programming"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ad_network"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#marketing_and_advertising"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_provider"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#furniture"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#womens_interests"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#computer_and_electronics"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#child_health"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#domain_names_and_register"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#business_training"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#trains_and_railroads"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#textiles_and_nonwovens"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#newspapers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#adult"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#military_and_defense"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#has_value"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#office_products"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#energy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#performing_arts"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#photography"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#technology_news"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#online_marketing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#real_estate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#automotive_news"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#tobacco"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#food_and_grocery_retailers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#gifts"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#insurance"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#travel"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#earth_sciences"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#womens_health"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#home_improvement"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#public_health_and_safety"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#astronomy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#biotechnology_and_pharmaceuticals"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#tv_and_video"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#adult"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#arts_and_entertainment"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#autos_and_vehicles"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#beauty_and_fitness"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#books_and_literature"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#business_and_industry"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#career_and_education"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#computer_and_electronics"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#finance"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#food_and_drink"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#gambling"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#games"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#health"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#home_and_garden"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#internet_and_telecom"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#law_and_government"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#news_and_media"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#people_and_society"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#pets_and_animals"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#recreation_and_hobbies"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#reference"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#science"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#shopping"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#sports"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#travel"/>
+        <Class IRI="#intention"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#travel"/>
+        <NamedIndividual IRI="#accommodation_and_hotels"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#finance"/>
+        <NamedIndividual IRI="#accounting"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#ad_network"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#addictions"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#adult"/>
+        <NamedIndividual IRI="#adult"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#aerospace_and_defence"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#agriculture"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#agriculture_and_forestry"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#travel"/>
+        <NamedIndividual IRI="#airlines_and_airports"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#alternative_and_natural_medicine"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#pets_and_animals"/>
+        <NamedIndividual IRI="#animal_products_and_service"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#animation_and_comics"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#antiques"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#antiques_and_collectibles"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#architecture"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#reference"/>
+        <NamedIndividual IRI="#archives"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#reference"/>
+        <NamedIndividual IRI="#ask_an_expert"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#associations"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#astronomy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#auctions"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#automotive_industry"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#automotive_news"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#aviation"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#awards"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#finance"/>
+        <NamedIndividual IRI="#banking"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#baseball"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#basketball"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#beauty_and_fitness"/>
+        <NamedIndividual IRI="#beauty"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#food_and_drink"/>
+        <NamedIndividual IRI="#beverages"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#gambling"/>
+        <NamedIndividual IRI="#bingo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#biology"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#biotechnology_and_pharmaceuticals"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#pets_and_animals"/>
+        <NamedIndividual IRI="#birds"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#games"/>
+        <NamedIndividual IRI="#board_and_card_games"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#boating"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#beauty_and_fitness"/>
+        <NamedIndividual IRI="#bodyart"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#books_and_literature"/>
+        <NamedIndividual IRI="#book_retailers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#boxing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#news_and_media"/>
+        <NamedIndividual IRI="#business_news"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#business_services"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#career_and_education"/>
+        <NamedIndividual IRI="#business_training"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#camps"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#car_buying"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#car_rentals"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#gambling"/>
+        <NamedIndividual IRI="#casinos"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#food_and_drink"/>
+        <NamedIndividual IRI="#catering"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#celebrities_and_entertainment_news"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#chats_and_forums"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#chemicals"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#chemistry"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#child_health"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#children"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#classifieds"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#climbing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#clothing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#collecting"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#news_and_media"/>
+        <NamedIndividual IRI="#college_and_university_press"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#computer_and_electronics"/>
+        <NamedIndividual IRI="#computer_hardware"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#computer_and_electronics"/>
+        <NamedIndividual IRI="#computer_security"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#conditions_and_diseases"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#construction_and_maintenance"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#computer_and_electronics"/>
+        <NamedIndividual IRI="#consumer_electronics"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#consumer_electronics"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#food_and_drink"/>
+        <NamedIndividual IRI="#cooking_and_recipes"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#beauty_and_fitness"/>
+        <NamedIndividual IRI="#cosmetics"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#coupons"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#crafts"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#crime_and_prosecution"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#customer_service"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#cycling_and_biking"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#death"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#dentistry"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#diagnostic_tests"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#reference"/>
+        <NamedIndividual IRI="#dictionaries_and_encyclopedias"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#dietary_supplements"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#reference"/>
+        <NamedIndividual IRI="#directories"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#disabled_and_special_needs"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#domain_names_and_register"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#drugs_and_therapy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#books_and_literature"/>
+        <NamedIndividual IRI="#e_books"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#e_commerce"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#earth_sciences"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#career_and_education"/>
+        <NamedIndividual IRI="#education"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#education_and_resources"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#educational_resources"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#email"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#energy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#engineering_and_technology"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#environment"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#equestrian"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#ethnic_and_regional"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#exercise_and_physical_activity"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#extreme_sports"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#fantasy_sports"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#fashion_and_modeling"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#file_sharing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#finance"/>
+        <NamedIndividual IRI="#financial_management"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#pets_and_animals"/>
+        <NamedIndividual IRI="#fish_and_aquaria"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#fishing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#beauty_and_fitness"/>
+        <NamedIndividual IRI="#fitness"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#flowers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#books_and_literature"/>
+        <NamedIndividual IRI="#folklore"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#food_and_drink"/>
+        <NamedIndividual IRI="#food_and_grocery_retailers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#football"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#furniture"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#home_and_garden"/>
+        <NamedIndividual IRI="#gardening"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#genealogy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#general_merchandise"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#gifts"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#golf"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#law_and_government"/>
+        <NamedIndividual IRI="#government"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#finance"/>
+        <NamedIndividual IRI="#grants_and_scholarships"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#computer_and_electronics"/>
+        <NamedIndividual IRI="#graphics_and_multimedia_tools"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#books_and_literature"/>
+        <NamedIndividual IRI="#guides_and_reviews"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#beauty_and_fitness"/>
+        <NamedIndividual IRI="#hair"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#healthcare_industry"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#history"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#holidays"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#home_and_garden"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#home_and_garden"/>
+        <NamedIndividual IRI="#home_improvement"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#pets_and_animals"/>
+        <NamedIndividual IRI="#horses"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#career_and_education"/>
+        <NamedIndividual IRI="#human_resources"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#humor"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#law_and_government"/>
+        <NamedIndividual IRI="#immigration_and_visas"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#industrial_goods_and_services"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#instruments_and_supplies"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#finance"/>
+        <NamedIndividual IRI="#insurance"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#home_and_garden"/>
+        <NamedIndividual IRI="#interior_decor"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#finance"/>
+        <NamedIndividual IRI="#investing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#jewelry"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#career_and_education"/>
+        <NamedIndividual IRI="#jobs_and_employment"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#law_and_government"/>
+        <NamedIndividual IRI="#law"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#reference"/>
+        <NamedIndividual IRI="#libraries_and_museums"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#gambling"/>
+        <NamedIndividual IRI="#lottery"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#news_and_media"/>
+        <NamedIndividual IRI="#magazines_and_e_zines"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#makes_and_models"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#reference"/>
+        <NamedIndividual IRI="#maps"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#marketing_and_advertising"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#martial_arts"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#math"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#medical_equipment_and_sensors"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#medicine"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#mens_health"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#mental_health"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#metals_and_mining"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#law_and_government"/>
+        <NamedIndividual IRI="#military_and_defense"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#games"/>
+        <NamedIndividual IRI="#miniatures"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#mobile_developers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#models"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#motorcycles"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#motorsports"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#movies"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#home_and_garden"/>
+        <NamedIndividual IRI="#moving_and_relocating"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#music"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#music_and_audio"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#computer_and_electronics"/>
+        <NamedIndividual IRI="#networking"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#news_and_media"/>
+        <NamedIndividual IRI="#newspapers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#nudism"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#home_and_garden"/>
+        <NamedIndividual IRI="#nursery_and_playroom"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#nutrition"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#office_products"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#games"/>
+        <NamedIndividual IRI="#online"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#online_marketing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#outdoors"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#performing_arts"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#pets_and_animals"/>
+        <NamedIndividual IRI="#pets"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#pharmacy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#philanthropy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#philosophy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#photography"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#physics"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#gambling"/>
+        <NamedIndividual IRI="#poker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#products_and_shopping"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#computer_and_electronics"/>
+        <NamedIndividual IRI="#programming"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#public_health_and_safety"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#publications"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#publishing_and_printing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#games"/>
+        <NamedIndividual IRI="#puzzles_and_brainteasers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#real_estate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#gambling"/>
+        <NamedIndividual IRI="#regulation_and_organizations"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#relationships_and_dating"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#religion_and_spirituality"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#reproductive_health"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#food_and_drink"/>
+        <NamedIndividual IRI="#restaurants_and_delivery"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#travel"/>
+        <NamedIndividual IRI="#roads_and_highways"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#games"/>
+        <NamedIndividual IRI="#roleplaying"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#rugby"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#running"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#scouting"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#search_engine"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#senior_health"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#beauty_and_fitness"/>
+        <NamedIndividual IRI="#skin_care"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#soccer"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#social_network"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#science"/>
+        <NamedIndividual IRI="#social_sciences"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#computer_and_electronics"/>
+        <NamedIndividual IRI="#software"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#gambling"/>
+        <NamedIndividual IRI="#sports"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#sports"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#news_and_media"/>
+        <NamedIndividual IRI="#sports_news"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#news_and_media"/>
+        <NamedIndividual IRI="#technology_news"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#telecommunications"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#tennis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#textiles_and_nonwovens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#theme_parks"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#tobacco"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#travel"/>
+        <NamedIndividual IRI="#tourism"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#autos_and_vehicles"/>
+        <NamedIndividual IRI="#trains_and_railroads"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#transportation_and_logistics"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#tv_and_video"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#career_and_education"/>
+        <NamedIndividual IRI="#universities_and_colleges"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#food_and_drink"/>
+        <NamedIndividual IRI="#vegetarian_and_vegan"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#games"/>
+        <NamedIndividual IRI="#video_games"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#arts_and_entertainment"/>
+        <NamedIndividual IRI="#visual_arts_and_design"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#volleyball"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#water_sports"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#recreation_and_hobbies"/>
+        <NamedIndividual IRI="#weapons"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#news_and_media"/>
+        <NamedIndividual IRI="#weather"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#web_design"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#internet_and_telecom"/>
+        <NamedIndividual IRI="#web_hosting"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#shopping"/>
+        <NamedIndividual IRI="#weddings"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#beauty_and_fitness"/>
+        <NamedIndividual IRI="#weight_loss"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#business_and_industry"/>
+        <NamedIndividual IRI="#wholesale_trade"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#sports"/>
+        <NamedIndividual IRI="#winter_sports"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#health"/>
+        <NamedIndividual IRI="#womens_health"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#womens_interests"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#finance"/>
+        <NamedIndividual IRI="#credit,_loans_and_mortgages"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#people_and_society"/>
+        <NamedIndividual IRI="#gay,_lesbian,_and_bisexual"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#provider"/>
+        <NamedIndividual IRI="http://carre.kmi.open.ac.uk/providers/facebook"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#provider"/>
+        <NamedIndividual IRI="http://carre.kmi.open.ac.uk/providers/twitter"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#provider"/>
+        <NamedIndividual IRI="http://carre.kmi.open.ac.uk/providers/web_queries"/>
+    </ClassAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_connection"/>
+        <ObjectUnionOf>
+            <Class IRI="#measurement"/>
+            <Class IRI="#user"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_date"/>
+        <Class IRI="#measurement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_intention"/>
+        <Class IRI="#measurement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_provider"/>
+        <Class IRI="#connection"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_weight"/>
+        <Class IRI="#measurement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#is_provided_by"/>
+        <Class IRI="#measurement"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_connection"/>
+        <Class IRI="#connection"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_date"/>
+        <Class IRI="#date"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_intention"/>
+        <Class IRI="#intention"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_provider"/>
+        <Class IRI="#provider"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_weight"/>
+        <Class IRI="#weight"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#is_provided_by"/>
+        <Class IRI="#provider"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#has_date_value"/>
+        <DataProperty IRI="#has_value"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#has_weight_value"/>
+        <DataProperty IRI="#has_value"/>
+    </SubDataPropertyOf>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_date_value"/>
+        <Class IRI="#date"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_weight_value"/>
+        <Class IRI="#weight"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_date_value"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_weight_value"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.2.8) https://github.com/owlcs/owlapi -->
+

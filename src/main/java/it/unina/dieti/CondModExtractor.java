@@ -36,7 +36,12 @@ public class CondModExtractor implements Extractor {
         intensionalPart.addAll(ontology.getRBoxAxioms(true));
 
         String ontologyIRI = manager.getOntologyDocumentIRI(ontology).toString().replace("<","").replace(">", "");
-        IRI newIRI = IRI.create(ontologyIRI.replace(".owl", "_filtered_intensional.owl"));
+        IRI newIRI = IRI.create(ontologyIRI + "_filtered_intensional");
+        if (Generals.debug()) {
+            System.err.println("Old ontology name: " + ontologyIRI);
+            System.err.println("New ontology name: " + newIRI.toString());
+        }
+
         OWLOntology o = manager.createOntology(intensionalPart, newIRI);
 
         Set<OWLAxiom> result = tboxExtractor.runExtractor(manager, o, modifiedSignature);

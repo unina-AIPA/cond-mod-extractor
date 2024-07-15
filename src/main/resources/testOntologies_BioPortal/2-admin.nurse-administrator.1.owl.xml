@@ -1,0 +1,1652 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/philshields/ontologies/2015/4/Administrator.owl"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/philshields/ontologies/2015/4/Administrator.owl">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/High_Blood_Pressure"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#adjusts"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Diploma"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/interdisciplinary_communications"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Slarty_Bartfast"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/hypothetical_ward.owl"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Functional_Status"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#shapes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#manages"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#affects"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Bed_Occupancy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/philshields/ontologies/2015/1/untitled-ontology-30#Family"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NSW_Health"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Dependent_Role"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#patient_name"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Clinical_Nurse_Consultant"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Bachelor_of_Nursing"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Intervention"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Full_Time"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Occupancy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#advises"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isDeterminedBy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Medical"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Execution_of_medical_orders"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Manual_handeling"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Care_Plan"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Multi_Disciplinary_Teams"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Policies_and_Procedures"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Assessment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#suggestsTo"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Case_Conference"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Cetirizine_Hydrochloride"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#initiates"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Clinical_Symptom_Control"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://purl.bioontology.org/ontology/SNOMEDCT/70944005"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Joe_Bleu"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#liaisesWith"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Mavis_Garkbit"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Ipratropium_bromide/salbutamol"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Drug_Theraputics"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Quality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Nutrition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Hospital"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Follow_up_Care"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#reports"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Physician_initiated_Treatment"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Casual"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Bachelor_of_Nursing_Honours"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/fall"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Commonwealth_Health"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Certificate"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#determines"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Falls"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#careFor"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gastric_reflux"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Meetings"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Disease_Education"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Case_Management"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Post_graduate_diploma"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Staff_Meetings"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Enalapril"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Clinical_Nurse_Specialist"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#medication_generic_name"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Googleplex_Starthinker"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_name"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Clinical_Risk"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nosocomial_Infection"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Nurse_Administrator"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Salbutamol"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Dan_Streetmentioner"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Recruitment"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Hyoscine_Butylbromide"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Coordination_of_Care"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Enrolled_Nurse"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Eccentrica_Gallumbits"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#KPI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Medicare"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#interdependent_role_name"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#ACAT"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#ACAS"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isGuidedBy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Esomeprazole"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Diagnosis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Registered_Nurse"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Blart_Versenwald"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Agency"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Doctor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#chairs"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_registration"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Operational_Manager"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isSubjectOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Masters_degree"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Rosters"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#toMeet"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#attend"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Family_Meeting"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#communicateWith"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Administrator"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#fills"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gout"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasARole"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#makes"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Health_District"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Graduate_RN"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#guides"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Zaphod_Beeblebrox/Zaphod_Beeblebrox.rdf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#measures"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Freedom_From_Complication"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAffect"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#templates"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Planning"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Full_time_Equivalent"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/transitional.owl#Insufficient_Gas_Exchange"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/PhD"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Jane_Arkleseizure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#IIMS_Reporting"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#WH&amp;S"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Audit"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#inputsTo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/John_Smith"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Clinical_Hand_Over"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gogrilla_Mincefriend"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Ford_Prefect"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#dependent_role_name"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Researcher"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isAdjustedBy"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#independent_role_name"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#diagnosis_name"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Models_of_Care"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Ulcer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Educator"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Emergency"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Surgical"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gag_Halfrunt"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#Morphene_Injection_IV"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ultimatelyAffects"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#physician_initiated_treatment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Budget"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#ACAS"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Hospital"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#ACAT"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Hospital"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Care_Plan"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Case_Conference"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Case_Conference"/>
+        <Class IRI="#Multi_Disciplinary_Teams"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Doctor"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Hospital"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+        <Class IRI="http://www.semanticweb.org/philshields/ontologies/2015/1/untitled-ontology-30#Family"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#WH&amp;S"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Policies_and_Procedures"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Bed_Occupancy"/>
+        <Class IRI="#Meetings"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Budget"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Clinical_Hand_Over"/>
+        <Class IRI="#Clinical_Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Clinical_Risk"/>
+        <Class IRI="#Meetings"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Commonwealth_Health"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Drug_Theraputics"/>
+        <Class IRI="#Clinical_Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Falls"/>
+        <Class IRI="#Clinical_Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Family_Meeting"/>
+        <Class IRI="#Meetings"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Full_time_Equivalent"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Health_District"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#KPI"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Manual_handeling"/>
+        <Class IRI="#Clinical_Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Medicare"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Meetings"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Multi_Disciplinary_Teams"/>
+        <Class IRI="#Meetings"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NSW_Health"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Nutrition"/>
+        <Class IRI="#Clinical_Risk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Occupancy"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Operational_Manager"/>
+        <Class IRI="#Meetings"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Planning"/>
+        <Class IRI="#Meetings"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Quality"/>
+        <Class IRI="#Meetings"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Recruitment"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Rosters"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Staff_Meetings"/>
+        <Class IRI="#Meetings"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Dependent_Role"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Agency"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Bachelor_of_Nursing"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Bachelor_of_Nursing_Honours"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Blart_Versenwald"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Case_Management"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Case_Management"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Casual"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Cetirizine_Hydrochloride"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Clinical_Nurse_Consultant"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Clinical_Nurse_Specialist"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Clinical_Symptom_Control"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Coordination_of_Care"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Coordination_of_Care"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Dan_Streetmentioner"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Disease_Education"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Eccentrica_Gallumbits"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Emergency"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Enalapril"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Enrolled_Nurse"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Esomeprazole"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Dependent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Execution_of_medical_orders"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Execution_of_medical_orders"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Ford_Prefect"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Freedom_From_Complication"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Full_Time"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Functional_Status"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gag_Halfrunt"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gag_Halfrunt"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gastric_reflux"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gogrilla_Mincefriend"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gogrilla_Mincefriend"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Googleplex_Starthinker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Googleplex_Starthinker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gout"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Graduate_RN"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/High_Blood_Pressure"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Hyoscine_Butylbromide"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Jane_Arkleseizure"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Joe_Bleu"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/John_Smith"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Masters_degree"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Mavis_Garkbit"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Mavis_Garkbit"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Medical"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nosocomial_Infection"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Administrator"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Assessment"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Assessment"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Educator"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Follow_up_Care"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Follow_up_Care"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Intervention"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Intervention"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Researcher"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Certificate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Diagnosis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Diagnosis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Diploma"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/PhD"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Dependent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Physician_initiated_Treatment"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Physician_initiated_Treatment"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Post_graduate_diploma"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Registered_Nurse"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Salbutamol"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Slarty_Bartfast"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Surgical"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Ulcer"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/fall"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/hypothetical_ward.owl"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/interdisciplinary_communications"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/interdisciplinary_communications"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI="owl:Thing"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Zaphod_Beeblebrox/Zaphod_Beeblebrox.rdf"/>
+    </ClassAssertion>
+    <SameIndividual>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Ipratropium_bromide/salbutamol"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Hyoscine_Butylbromide"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Ipratropium_bromide/salbutamol"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Salbutamol"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="http://purl.bioontology.org/ontology/SNOMEDCT/70944005"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/transitional.owl#Insufficient_Gas_Exchange"/>
+    </SameIndividual>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Bachelor_of_Nursing"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Nursing Certificate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Bachelor_of_Nursing_Honours"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Nursing Diploma</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Blart_Versenwald"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Blart Versenwald</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#interdependent_role_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Case_Management"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Case management</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#medication_generic_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Cetirizine_Hydrochloride"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Cetirizine Hydrochloride</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Clinical_Nurse_Consultant"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Clinical Nurse Consultant</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Clinical_Nurse_Specialist"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Clinical Nurse Specialist</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#interdependent_role_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Coordination_of_Care"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">coordination of care</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Dan_Streetmentioner"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Dan Streetmentioner</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Eccentrica_Gallumbits"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Eccentrica Gallumbits</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#medication_generic_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Enalapril"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Enalapril</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Enrolled_Nurse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Enrolled Nurse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#medication_generic_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Esomeprazole"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Esomeprazole</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#dependent_role_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Execution_of_medical_orders"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Execution of medical orders</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Ford_Prefect"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Ford Prefect</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#patient_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gag_Halfrunt"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Gag Halfrunt</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#diagnosis_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gastric_reflux"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Gastric reflux</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#patient_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gogrilla_Mincefriend"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Gogrilla Mincefriend</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#patient_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Googleplex_Starthinker"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Googleplex Starthinker</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#diagnosis_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Gout"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Gout</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Graduate_RN"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Graduate RN</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#diagnosis_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/High_Blood_Pressure"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">High Blood Pressure</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#medication_generic_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Hyoscine_Butylbromide"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">hyoscine Butylbromide</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Jane_Arkleseizure"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Jane Arkleseizure</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Joe_Bleu"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Joe Bleu</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/John_Smith"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">John Smith</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Masters_degree"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Bachelor of Nursing</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#patient_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Mavis_Garkbit"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Mavis Garkbit</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Administrator"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Nurse Administrator</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#independent_role_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Assessment"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">nurse assessment</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Educator"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Nurse Educator</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#independent_role_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Follow_up_Care"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">nurse follow up care</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#independent_role_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Intervention"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">nurse intervention</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nurse_Researcher"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Nurse Researcher</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Certificate"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Nursing Certificate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#independent_role_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Diagnosis"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">nursing diagnosis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Nursing_Diploma"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Nursing Diploma</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/PhD"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">PhD</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#Morphene_Injection_IV"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Physician_initiated_Treatment"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Zaphod_BeebleBrox
+Mavis_Garkbit
+2 Mg
+20/12/2013 09:20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Post_graduate_diploma"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Post graduate diploma</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Registered_Nurse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Registered Nurse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Slarty_Bartfast"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Slarty Bartfast</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#interdependent_role_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/interdisciplinary_communications"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">interdisciplinary communications</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <NamedIndividual IRI="http://www.cablesat.com.au/research/Zaphod_Beeblebrox/Zaphod_Beeblebrox.rdf"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Zaphod Beeblebrox</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#attend"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasAffect"/>
+        <ObjectProperty IRI="#affects"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isAdjustedBy"/>
+        <ObjectProperty IRI="#adjusts"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isDeterminedBy"/>
+        <ObjectProperty IRI="#determines"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#isGuidedBy"/>
+        <ObjectProperty IRI="#guides"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#adjusts"/>
+        <ObjectProperty IRI="#isAdjustedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#affects"/>
+        <ObjectProperty IRI="#hasAffect"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#determines"/>
+        <ObjectProperty IRI="#isDeterminedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#guides"/>
+        <ObjectProperty IRI="#isGuidedBy"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#adjusts"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#advises"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#affects"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#attend"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#careFor"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#chairs"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#communicateWith"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#determines"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#fills"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#guides"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasARole"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasAffect"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#initiates"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#inputsTo"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isAdjustedBy"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isGuidedBy"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#isSubjectOf"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#liaisesWith"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#makes"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#manages"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#measures"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#reports"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#shapes"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#suggestsTo"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#templates"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#toMeet"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#ultimatelyAffects"/>
+    </FunctionalObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#adjusts"/>
+        <Class IRI="#Occupancy"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#advises"/>
+        <Class IRI="#Clinical_Risk"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#affects"/>
+        <Class IRI="#Budget"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#attend"/>
+        <Class IRI="http://www.semanticweb.org/philshields/ontologies/2015/1/untitled-ontology-30#Family"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#chairs"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#communicateWith"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Doctor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#determines"/>
+        <Class IRI="#Budget"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#fills"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#guides"/>
+        <Class IRI="#Planning"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasARole"/>
+        <Class IRI="#Nurse_Administrator"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#initiates"/>
+        <Class IRI="#Rosters"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isDeterminedBy"/>
+        <Class IRI="#Recruitment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#isSubjectOf"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#liaisesWith"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#makes"/>
+        <Class IRI="#Recruitment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#manages"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="#Audit"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#reports"/>
+        <Class IRI="#Occupancy"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#shapes"/>
+        <Class IRI="#Clinical_Risk"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#shapes"/>
+        <Class IRI="#Falls"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#shapes"/>
+        <Class IRI="#Health_District"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#shapes"/>
+        <Class IRI="#Manual_handeling"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#shapes"/>
+        <Class IRI="#NSW_Health"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#shapes"/>
+        <Class IRI="#Quality"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#suggestsTo"/>
+        <Class IRI="#Multi_Disciplinary_Teams"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#templates"/>
+        <Class IRI="#Commonwealth_Health"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#toMeet"/>
+        <Class IRI="#Recruitment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#ultimatelyAffects"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Policies_and_Procedures"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#adjusts"/>
+        <Class IRI="#KPI"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#adjusts"/>
+        <Class IRI="#Rosters"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#advises"/>
+        <Class IRI="#Drug_Theraputics"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#advises"/>
+        <Class IRI="#Falls"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#advises"/>
+        <Class IRI="#Manual_handeling"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#advises"/>
+        <Class IRI="#Quality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affects"/>
+        <Class IRI="#Bed_Occupancy"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affects"/>
+        <Class IRI="#Occupancy"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affects"/>
+        <Class IRI="#Rosters"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#careFor"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#chairs"/>
+        <Class IRI="#Meetings"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#communicateWith"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#determines"/>
+        <Class IRI="#Full_time_Equivalent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#determines"/>
+        <Class IRI="#KPI"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#determines"/>
+        <Class IRI="#Recruitment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#fills"/>
+        <Class IRI="#Occupancy"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#guides"/>
+        <Class IRI="#Meetings"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#guides"/>
+        <Class IRI="#Models_of_Care"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasARole"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Dependent_Role"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasARole"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasARole"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Case_Conference"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#IIMS_Reporting"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="#Bed_Occupancy"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="#Clinical_Hand_Over"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="#Clinical_Risk"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="#Falls"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="#Manual_handeling"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="#Quality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inputsTo"/>
+        <Class IRI="#Staff_Meetings"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isDeterminedBy"/>
+        <Class IRI="#Full_time_Equivalent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isSubjectOf"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#IIMS_Reporting"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#isSubjectOf"/>
+        <Class IRI="#Meetings"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#liaisesWith"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#External_Agencies"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#manages"/>
+        <Class IRI="#Budget"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#manages"/>
+        <Class IRI="#Planning"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#IIMS_Reporting"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="#Clinical_Risk"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="#Falls"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="#KPI"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="#Planning"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#measures"/>
+        <Class IRI="#Quality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#reports"/>
+        <Class IRI="#Bed_Occupancy"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#shapes"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Policies_and_Procedures"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#templates"/>
+        <Class IRI="#Models_of_Care"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#toMeet"/>
+        <Class IRI="#KPI"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#ultimatelyAffects"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#ultimatelyAffects"/>
+        <Class IRI="#Meetings"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#ultimatelyAffects"/>
+        <Class IRI="#Models_of_Care"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#Morphene_Injection_IV"/>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#physician_initiated_treatment"/>
+    </SubDataPropertyOf>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#dependent_role_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#diagnosis_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#independent_role_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#interdependent_role_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#medication_generic_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_registration"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#patient_name"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#physician_initiated_treatment"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#dependent_role_name"/>
+        <ObjectUnionOf>
+            <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Dependent_Role"/>
+            <Class abbreviatedIRI="owl:Thing"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#independent_role_name"/>
+        <ObjectUnionOf>
+            <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_Independent_Role"/>
+            <Class abbreviatedIRI="owl:Thing"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#interdependent_role_name"/>
+        <ObjectUnionOf>
+            <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Nurses_interdependent_Role"/>
+            <Class abbreviatedIRI="owl:Thing"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#patient_name"/>
+        <Class IRI="http://www.cablesat.com.au/research/transitional.owl#Patient"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#dependent_role_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#diagnosis_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#employee_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#independent_role_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#interdependent_role_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#medication_generic_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_designation_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_education_level_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#nurse_registration"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#patient_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.cablesat.com.au/research/transitional.owl#physician_initiated_treatment"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.2.8) https://github.com/owlcs/owlapi -->
+

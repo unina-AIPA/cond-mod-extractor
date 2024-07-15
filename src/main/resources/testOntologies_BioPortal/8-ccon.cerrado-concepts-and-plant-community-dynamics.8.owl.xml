@@ -1,0 +1,3588 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://cerrado.linkeddata.es/ecology/ccon#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://cerrado.linkeddata.es/ecology/ccon#">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <NamedIndividual IRI="Syagrus_comosa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Qualea_multiflora"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Aspidosperma_macrocarpon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Natality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SpeciesRichness"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasDistribution"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasComponent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="decreases"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Connarus_suberosus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Eremanthus_goyazensis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#CommunityStructure"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Moriche_Palm"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Kielmeyera_speciosa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Ecosystem"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasSpecificName"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Eriotheca_pubescens"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isCharacteristicOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Vellozia_squamata"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Roupala_montana"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Lafoensia_pacari"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tocoyena_formosa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Periodicity"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.fao.org/aims/aos/cwr.owl#isPartOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Aegiphila_lhotzkiana"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Ecoregion"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#SeasonalVariation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Enterolobium_gummiferum"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Density"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="WetSeason"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PopulationDensity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CerradoDeterminingFactors"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Guapira_salicifolia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Cerradao"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Rourea_induta"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Kielmeyera_variabilis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_01000203"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Myracrodruon_urundeuva"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasStatus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Vochysia_thyrsoidea"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Qualea_multiflora"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#mappingRelation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ComunityDynamics"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SpeciesEvenness"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Periandra_mediterranea"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m.02r5m6g"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Pisonia_noxia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Eriotheca_pubescens"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SimpsonsIndex"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isStatusOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Vatairea_macrocarpa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000446"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Biosphere"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Mauritia_flexuosa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Schefflera__macrocarpa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="PielousEvenness"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Eremanthus_glomerulatus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Kielmeyera_variabilis"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasGrowth"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasRecruitment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="ConservationStatus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CerradoSensuLato"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CampoCerrado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Mortality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#VegetationCover"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="FireIncidence"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Hymenaea_stigonocarpa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Syagrus_flexuosa"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasMortality"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Pterodon_pubescens"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Schefflera_macrocarpa"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isPartOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Jacaranda_decurrens"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Byrsonima_crassa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Climate"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isAffectedBy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Acosmium_dasycarpum"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="BasalArea"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Soil"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Eremanthus_goyazensi"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Difference"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="NumberOfIndividuos"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Vochysia_elliptica"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Anacardium_humile"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Dimorphandra_molli"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Anacardium_humile"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Cybistax_antisyphilitica"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Hymenaea_stigonocarpa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Casearia_sylvestris"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Acosmium_dasycarpum"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SpeciesCompositionSimilarity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Species"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Syagrus_flexuosa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Pterodon_pubescens"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Plant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PopulationSize"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Jacaranda_decurrens"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Metapopulation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SpeciesDiversity"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isCharacterizedBy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Shrub"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Diospyros_burchellii"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Kielmeyera_coriacea"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isIncreasedBy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SorensensSimilarityIndex"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="DrySeason"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Erythroxylum_deciduum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Connarus_suberosus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Syagrus_comosa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Vegetation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Miconia_pohliana"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CerradoSensuStricto"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Vochysia_elliptica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="SpecificName"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="TropicalGrassland"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Enterolobium_gummiferum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Symplocos_rhamnifolia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="RelativeHumidity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Miconia_pohliana"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Woodland"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Aegiphila_lhotzkiana"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isMortalityOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Roupala_montana"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Erythroxylum_deciduum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Cybianthus_detergens"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Byrsonima_crassa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="TropicalSeason"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasNatality"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Mimosa_claussenii"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Spiranthera_odoratissima"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Hirtella_ciliata"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Austroplenckia_populnea"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Specimen"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Qualea_grandiflora"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Aspidosperma_tomentosum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Plenckia_populnea"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Kielmeyera_coriacea"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Erythroxylum_tortuosum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Cybianthus_detergens"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Dendropanax_cuneatus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Byrsonima_verbascifolia"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isHabitatOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Dalbergia_miscolobium"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Pouteria_ramiflora"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="hasNumberOfIndividuals"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isSpecificNameOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Piptocarpha_rotundifolia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="WoodLayer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Erythroxylum_tortuosum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Annona_tomentosa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Dalbergia_miscolobium"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Dendropanax_cuneatus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="PopulationDynamics"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Habitat"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#VascularPlant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Season"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Byrsonima_coccolobifolia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Miconia_albicans"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Environment"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Blepharocalyx_suaveolens"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Annona_crassiflora"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Miconia_fallax"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="affects"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="DiameterClassDistribution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="GeographicalDistribution"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Precipitation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Sample"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="shannonsDiversityIndex"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="FireRegime"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Cerrado"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isRecruitmentOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Tabebuia_ochracea"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Sclerolobium_paniculatum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Erythroxylum_suberosum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Annona_tomentosa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Casearia_sylvestris"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Savanna"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Styrax_ferrugineus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Organism"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Styrax_ferrugineus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Recruitment"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Tabebuia_ochracea"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Cybistax_antisyphilitica"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Byrsonima_verbascifolia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Byrsonima_coccolobifolia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Sclerolobium_paniculatum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Blepharocalyx_suaveolens"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Heteropterys_byrsonimifolia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m.0269bcv"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Caryocar_brasiliense"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#SavannaHabitat"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Cardiopetalum_calophyllum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Hancornia_speciosa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Miconia_albicans"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Miconia_fallax"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Stryphnodendron_adstringens"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Guapira_noxia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Palicourea_rigida"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Vochysia_thyrsoidea"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isGrowthOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Myracrodruon_urundeuva"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000428"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Vatairea_macrocarpa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Piptocarpha_rotundifolia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="GroundLayer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Dimorphandra_mollis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="DiversityIndex"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Neea_theifera"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Ouratea_hexasperma"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="TropicalSeasonalForest"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isDecreasedBy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#TerrestrialHabitat"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Myrsine_guianensis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Grass"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Erythroxylum_suberosum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Pouteria_ramiflora"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Annona_crassiflora"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Couepia_grandiflora"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Aspidosperma_tomentosum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Cardiopetalum_calophyllum"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/page/Caryocar_brasiliense"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Aspidosperma_macrocarpon"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="isNatalityOf"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Syagrus_petraea"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CampoLimpo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Qualea_parviflora"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="GrowthRate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Couepia_grandiflora"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Davilla_elliptica"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Salacia_crassifolia"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Hancornia_pubescens"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="HerbaceousPlant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PlantCommunity"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Neea_theifera"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="increases"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Pisonia_graciliflora"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="CampoSujo"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Diversity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Tree"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Tocoyena_formosa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m/0pl0_62"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Biodiversity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Eukaryote"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="Temperature"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="Miconia_ferruginata"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="Density"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PopulationDensity"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="NumberOfIndividuos"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PopulationSize"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="Savanna"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#SavannaHabitat"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="Season"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#SeasonalVariation"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000446"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#TerrestrialHabitat"/>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="BasalArea"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#CommunityStructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Biodiversity"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Diversity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="BiologicalOrganizationLevel"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="CampoCerrado"/>
+        <Class IRI="Savanna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="CampoLimpo"/>
+        <Class IRI="TropicalGrassland"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="CampoSujo"/>
+        <Class IRI="Savanna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Cerradao"/>
+        <Class IRI="TropicalSeasonalForest"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Cerrado"/>
+        <Class IRI="Ecoregion"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="CerradoDeterminingFactors"/>
+        <Class IRI="Environment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="CerradoSensuLato"/>
+        <Class IRI="Cerrado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="CerradoSensuStricto"/>
+        <Class IRI="Savanna"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Climate"/>
+        <Class IRI="CerradoDeterminingFactors"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Climate"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="hasComponent"/>
+            <Class IRI="Precipitation"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Climate"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="hasComponent"/>
+            <Class IRI="RelativeHumidity"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ComunityDynamics"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="ComunityDynamics"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isCharacteristicOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PlantCommunity"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Density"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#CommunityStructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="DiameterClassDistribution"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#CommunityStructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Difference"/>
+        <Class IRI="ComunityDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="DiversityIndex"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Diversity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="DrySeason"/>
+        <Class IRI="TropicalSeason"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Ecoregion"/>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Ecoregion"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Biosphere"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Environment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="affects"/>
+            <Class IRI="BiologicalOrganizationLevel"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Environment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="affects"/>
+            <Class IRI="Species"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Environment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="affects"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="FireIncidence"/>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_01000203"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="FireIncidence"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="decreases"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="FireIncidence"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="increases"/>
+            <Class IRI="GroundLayer"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="FireRegime"/>
+        <Class IRI="CerradoDeterminingFactors"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Grass"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Grass"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="GroundLayer"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="GroundLayer"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#VegetationCover"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="GroundLayer"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="hasComponent"/>
+            <Class IRI="Grass"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="GroundLayer"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="hasComponent"/>
+            <Class IRI="HerbaceousPlant"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="GroundLayer"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="GroundLayer"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="TropicalGrassland"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="GrowthRate"/>
+        <Class IRI="ComunityDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="GrowthRate"/>
+        <Class IRI="PopulationDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="HerbaceousPlant"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="HerbaceousPlant"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="GroundLayer"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Metapopulation"/>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Metapopulation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Species"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Metapopulation"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Mortality"/>
+        <Class IRI="ComunityDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Mortality"/>
+        <Class IRI="PopulationDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Natality"/>
+        <Class IRI="PopulationDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="NumberOfIndividuos"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#CommunityStructure"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="PielousEvenness"/>
+        <Class IRI="SpeciesEvenness"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="PopulationDynamics"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Precipitation"/>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_01000203"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Precipitation"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="decreases"/>
+            <Class IRI="GroundLayer"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Precipitation"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="increases"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Recruitment"/>
+        <Class IRI="ComunityDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="RelativeHumidity"/>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_01000203"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Savanna"/>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000446"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Savanna"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuLato"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Season"/>
+        <Class IRI="Environment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Season"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Periodicity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Shrub"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Shrub"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="SimpsonsIndex"/>
+        <Class IRI="SpeciesDiversity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Soil"/>
+        <Class IRI="CerradoDeterminingFactors"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="SorensensSimilarityIndex"/>
+        <Class IRI="SpeciesCompositionSimilarity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="SpeciesCompositionSimilarity"/>
+        <Class IRI="DiversityIndex"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="SpeciesDiversity"/>
+        <Class IRI="DiversityIndex"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="SpeciesEvenness"/>
+        <Class IRI="DiversityIndex"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="SpeciesRichness"/>
+        <Class IRI="DiversityIndex"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Temperature"/>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_01000203"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Tree"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="Tree"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="TropicalGrassland"/>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000446"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="TropicalGrassland"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuLato"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="TropicalSeason"/>
+        <Class IRI="Season"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="TropicalSeasonalForest"/>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000446"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="TropicalSeasonalForest"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuLato"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="WetSeason"/>
+        <Class IRI="TropicalSeason"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="WoodLayer"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#VegetationCover"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="WoodLayer"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="hasComponent"/>
+            <Class IRI="Shrub"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="WoodLayer"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="hasComponent"/>
+            <Class IRI="Tree"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="WoodLayer"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="WoodLayer"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="TropicalSeasonalForest"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="shannonsDiversityIndex"/>
+        <Class IRI="SpeciesDiversity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000428"/>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000428"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Biosphere"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000446"/>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000428"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://purl.obolibrary.org/obo/ENVO_01000203"/>
+        <Class IRI="Environment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#VascularPlant"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Biosphere"/>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isCharacterizedBy"/>
+            <Class IRI="ComunityDynamics"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isCharacterizedBy"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#CommunityStructure"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isCharacterizedBy"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Diversity"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000428"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Ecosystem"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#CommunityStructure"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#CommunityStructure"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isCharacteristicOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PlantCommunity"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Diversity"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Ecosystem"/>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Ecosystem"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Ecoregion"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Ecosystem"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="http://purl.obolibrary.org/obo/ENVO_00000428"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Eukaryote"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Organism"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Habitat"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Ecosystem"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Habitat"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.fao.org/aims/aos/cwr.owl#isPartOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Ecosystem"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Organism"/>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Organism"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Periodicity"/>
+        <Class IRI="Environment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Plant"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Eukaryote"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PlantCommunity"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+        <Class IRI="BiologicalOrganizationLevel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Metapopulation"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Species"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PopulationDensity"/>
+        <Class IRI="PopulationDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PopulationSize"/>
+        <Class IRI="PopulationDynamics"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Sample"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#SavannaHabitat"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#TerrestrialHabitat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#SeasonalVariation"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Periodicity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Specimen"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Sample"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#TerrestrialHabitat"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Habitat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#VascularPlant"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Plant"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Vegetation"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#PlantCommunity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#VegetationCover"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Vegetation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Woodland"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#TerrestrialHabitat"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="CampoCerrado"/>
+        <Class IRI="CampoSujo"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="CampoCerrado"/>
+        <Class IRI="CerradoSensuStricto"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="CampoSujo"/>
+        <Class IRI="CerradoSensuStricto"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="DrySeason"/>
+        <Class IRI="WetSeason"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="Grass"/>
+        <Class IRI="HerbaceousPlant"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="Grass"/>
+        <Class IRI="Shrub"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="Grass"/>
+        <Class IRI="Tree"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="GroundLayer"/>
+        <Class IRI="WoodLayer"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="HerbaceousPlant"/>
+        <Class IRI="Shrub"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="HerbaceousPlant"/>
+        <Class IRI="Tree"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="Shrub"/>
+        <Class IRI="Tree"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#SavannaHabitat"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Woodland"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Acosmium_dasycarpum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Acosmium_dasycarpum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerradao"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Acosmium_dasycarpum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Acosmium_dasycarpum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Acosmium_dasycarpum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Aegiphila_lhotzkiana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Aegiphila_lhotzkiana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuLato"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Aegiphila_lhotzkiana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Aegiphila_lhotzkiana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Anacardium_humile"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Anacardium_humile"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Annona_crassiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Annona_crassiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Annona_crassiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Annona_crassiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Annona_crassiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Annona_tomentosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Annona_tomentosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Aspidosperma_macrocarpon"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Aspidosperma_macrocarpon"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Aspidosperma_macrocarpon"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Aspidosperma_macrocarpon"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Aspidosperma_macrocarpon"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Aspidosperma_tomentosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Aspidosperma_tomentosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="TropicalSeasonalForest"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Aspidosperma_tomentosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Blepharocalyx_suaveolens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Blepharocalyx_suaveolens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Byrsonima_coccolobifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Byrsonima_coccolobifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Byrsonima_coccolobifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Byrsonima_coccolobifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Byrsonima_crassa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Byrsonima_crassa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Byrsonima_crassa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Byrsonima_crassa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Byrsonima_verbascifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Byrsonima_verbascifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Byrsonima_verbascifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Byrsonima_verbascifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Cardiopetalum_calophyllum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Cardiopetalum_calophyllum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CampoSujo"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Cardiopetalum_calophyllum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerradao"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Cardiopetalum_calophyllum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Cardiopetalum_calophyllum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Caryocar_brasiliense"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Caryocar_brasiliense"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerradao"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Caryocar_brasiliense"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Caryocar_brasiliense"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Caryocar_brasiliense"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Casearia_sylvestris"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Casearia_sylvestris"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Connarus_suberosus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Connarus_suberosus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Connarus_suberosus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Connarus_suberosus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Couepia_grandiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Couepia_grandiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Couepia_grandiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Couepia_grandiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Cybianthus_detergens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Cybianthus_detergens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Cybistax_antisyphilitica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Cybistax_antisyphilitica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Cybistax_antisyphilitica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Cybistax_antisyphilitica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Dalbergia_miscolobium"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Dalbergia_miscolobium"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Dalbergia_miscolobium"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="TropicalSeasonalForest"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Dalbergia_miscolobium"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Dalbergia_miscolobium"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Davilla_elliptica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Davilla_elliptica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Davilla_elliptica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Davilla_elliptica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Dendropanax_cuneatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Dendropanax_cuneatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerrado"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Dendropanax_cuneatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Dendropanax_cuneatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Dimorphandra_mollis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Dimorphandra_mollis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Dimorphandra_mollis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Dimorphandra_mollis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Diospyros_burchellii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Diospyros_burchellii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Diospyros_burchellii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Diospyros_burchellii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Enterolobium_gummiferum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Enterolobium_gummiferum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Enterolobium_gummiferum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Enterolobium_gummiferum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Eremanthus_glomerulatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Eremanthus_glomerulatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Eremanthus_glomerulatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Eremanthus_glomerulatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Eremanthus_goyazensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Eremanthus_goyazensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Eremanthus_goyazensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Eremanthus_goyazensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Eriotheca_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Eriotheca_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Eriotheca_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Eriotheca_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Erythroxylum_deciduum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Erythroxylum_deciduum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Erythroxylum_deciduum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Erythroxylum_deciduum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Erythroxylum_suberosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Erythroxylum_suberosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Erythroxylum_suberosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Erythroxylum_suberosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Erythroxylum_suberosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Erythroxylum_tortuosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Erythroxylum_tortuosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Erythroxylum_tortuosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Erythroxylum_tortuosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Erythroxylum_tortuosum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Guapira_noxia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Guapira_noxia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Guapira_noxia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Guapira_noxia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Guapira_noxia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Guapira_salicifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Guapira_salicifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Guapira_salicifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Guapira_salicifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Guapira_salicifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Hancornia_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Hancornia_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Hancornia_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Species"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Hancornia_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerradao"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Hancornia_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Hancornia_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Hancornia_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Hancornia_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Hancornia_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerradao"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Hancornia_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Hancornia_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Hancornia_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Heteropterys_byrsonimifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Heteropterys_byrsonimifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Heteropterys_byrsonimifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Heteropterys_byrsonimifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Heteropterys_byrsonimifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Hirtella_ciliata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Hirtella_ciliata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Hymenaea_stigonocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Hymenaea_stigonocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Jacaranda_decurrens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Jacaranda_decurrens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Kielmeyera_coriacea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Kielmeyera_coriacea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Kielmeyera_coriacea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Kielmeyera_coriacea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Kielmeyera_coriacea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Kielmeyera_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Kielmeyera_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Kielmeyera_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Kielmeyera_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Kielmeyera_speciosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Kielmeyera_variabilis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Kielmeyera_variabilis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Lafoensia_pacari"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Lafoensia_pacari"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Lafoensia_pacari"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Lafoensia_pacari"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Lafoensia_pacari"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Mauritia_flexuosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Mauritia_flexuosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Mauritia_flexuosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="TropicalSeasonalForest"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Mauritia_flexuosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Mauritia_flexuosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Miconia_albicans"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Miconia_albicans"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Miconia_albicans"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Miconia_albicans"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Miconia_albicans"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Miconia_fallax"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Miconia_fallax"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Miconia_fallax"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Miconia_fallax"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Miconia_fallax"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Miconia_ferruginata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Miconia_ferruginata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Miconia_ferruginata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Miconia_ferruginata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Miconia_ferruginata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Miconia_pohliana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Miconia_pohliana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Miconia_pohliana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Miconia_pohliana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Miconia_pohliana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Mimosa_claussenii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Mimosa_claussenii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Mimosa_claussenii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Mimosa_claussenii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Mimosa_claussenii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Myracrodruon_urundeuva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Myracrodruon_urundeuva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Myracrodruon_urundeuva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Myracrodruon_urundeuva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="TropicalSeasonalForest"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Myracrodruon_urundeuva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Myracrodruon_urundeuva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Myrsine_guianensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Myrsine_guianensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Myrsine_guianensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Myrsine_guianensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="TropicalSeasonalForest"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Myrsine_guianensis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Neea_theifera"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Neea_theifera"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Neea_theifera"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Neea_theifera"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Neea_theifera"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Ouratea_hexasperma"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Ouratea_hexasperma"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerradao"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Ouratea_hexasperma"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Ouratea_hexasperma"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Palicourea_rigida"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Palicourea_rigida"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Palicourea_rigida"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Palicourea_rigida"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Periandra_mediterranea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Periandra_mediterranea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Piptocarpha_rotundifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Piptocarpha_rotundifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Angiosperm"/>
+        <NamedIndividual IRI="Piptocarpha_rotundifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Piptocarpha_rotundifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Pisonia_graciliflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Pisonia_graciliflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerradao"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Pisonia_graciliflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Pisonia_graciliflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Pisonia_noxia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Pisonia_noxia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Pisonia_noxia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Plenckia_populnea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Plenckia_populnea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Plenckia_populnea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Pouteria_ramiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Pouteria_ramiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Pouteria_ramiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Pterodon_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Pterodon_pubescens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Qualea_grandiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Qualea_grandiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Qualea_grandiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Qualea_grandiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Qualea_multiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Qualea_multiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Qualea_multiflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Qualea_parviflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Qualea_parviflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Qualea_parviflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Qualea_parviflora"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Roupala_montana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Roupala_montana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Roupala_montana"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Rourea_induta"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Rourea_induta"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Rourea_induta"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Species"/>
+        </ObjectSomeValuesFrom>
+        <NamedIndividual IRI="Rourea_induta"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Salacia_crassifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Salacia_crassifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Salacia_crassifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Schefflera__macrocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Schefflera__macrocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Cerradao"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Schefflera__macrocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Schefflera__macrocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="WoodLayer"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Schefflera__macrocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Sclerolobium_paniculatum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Sclerolobium_paniculatum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Sclerolobium_paniculatum"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Spiranthera_odoratissima"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Spiranthera_odoratissima"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Stryphnodendron_adstringens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Stryphnodendron_adstringens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="CerradoSensuStricto"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Stryphnodendron_adstringens"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Styrax_ferrugineus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Styrax_ferrugineus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Styrax_ferrugineus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Syagrus_comosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Syagrus_comosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Syagrus_comosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Syagrus_flexuosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Syagrus_flexuosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="isPartOf"/>
+            <Class IRI="Savanna"/>
+        </ObjectAllValuesFrom>
+        <NamedIndividual IRI="Syagrus_flexuosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Syagrus_petraea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Syagrus_petraea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Symplocos_rhamnifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Symplocos_rhamnifolia"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Tabebuia_ochracea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Tabebuia_ochracea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Tocoyena_formosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Tocoyena_formosa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Vatairea_macrocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Vatairea_macrocarpa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Vellozia_squamata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Vellozia_squamata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Vochysia_elliptica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Vochysia_elliptica"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="Vochysia_thyrsoidea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="Vochysia_thyrsoidea"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m.0269bcv"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="Species"/>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m.02r5m6g"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="WoodLayer"/>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m.02r5m6g"/>
+    </ClassAssertion>
+    <SameIndividual>
+        <NamedIndividual IRI="Acosmium_dasycarpum"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Acosmium_dasycarpum"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Aegiphila_lhotzkiana"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Aegiphila_lhotzkiana"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Anacardium_humile"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Anacardium_humile"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Annona_crassiflora"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Annona_crassiflora"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Annona_tomentosa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Annona_tomentosa"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Aspidosperma_macrocarpon"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Aspidosperma_macrocarpon"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Aspidosperma_tomentosum"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Aspidosperma_tomentosum"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Blepharocalyx_suaveolens"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Blepharocalyx_suaveolens"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Byrsonima_coccolobifolia"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Byrsonima_coccolobifolia"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Byrsonima_crassa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Byrsonima_crassa"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Byrsonima_verbascifolia"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Byrsonima_verbascifolia"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Cardiopetalum_calophyllum"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Cardiopetalum_calophyllum"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Caryocar_brasiliense"/>
+        <NamedIndividual IRI="http://dbpedia.org/page/Caryocar_brasiliense"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Casearia_sylvestris"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Casearia_sylvestris"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Connarus_suberosus"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Connarus_suberosus"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Couepia_grandiflora"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Couepia_grandiflora"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Cybianthus_detergens"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Cybianthus_detergens"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Cybistax_antisyphilitica"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Cybistax_antisyphilitica"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Dalbergia_miscolobium"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Dalbergia_miscolobium"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Dendropanax_cuneatus"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Dendropanax_cuneatus"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Dimorphandra_mollis"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Dimorphandra_molli"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Enterolobium_gummiferum"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Enterolobium_gummiferum"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Eremanthus_goyazensis"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Eremanthus_goyazensi"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Eriotheca_pubescens"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Eriotheca_pubescens"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Erythroxylum_deciduum"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Erythroxylum_deciduum"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Erythroxylum_suberosum"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Erythroxylum_suberosum"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Erythroxylum_tortuosum"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Erythroxylum_tortuosum"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Guapira_noxia"/>
+        <NamedIndividual IRI="Pisonia_noxia"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Guapira_salicifolia"/>
+        <NamedIndividual IRI="Pisonia_graciliflora"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Hancornia_speciosa"/>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m.0269bcv"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Hymenaea_stigonocarpa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Hymenaea_stigonocarpa"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Jacaranda_decurrens"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Jacaranda_decurrens"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Jacaranda_decurrens"/>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m.02r5m6g"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Kielmeyera_coriacea"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Kielmeyera_coriacea"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Kielmeyera_variabilis"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Kielmeyera_variabilis"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Mauritia_flexuosa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Moriche_Palm"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Miconia_albicans"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Miconia_albicans"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Miconia_fallax"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Miconia_fallax"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Miconia_pohliana"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Miconia_pohliana"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Myracrodruon_urundeuva"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Myracrodruon_urundeuva"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Neea_theifera"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Neea_theifera"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Piptocarpha_rotundifolia"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Piptocarpha_rotundifolia"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Plenckia_populnea"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Austroplenckia_populnea"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Pouteria_ramiflora"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Pouteria_ramiflora"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Pterodon_pubescens"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Pterodon_pubescens"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Qualea_multiflora"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Qualea_multiflora"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Roupala_montana"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Roupala_montana"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Schefflera__macrocarpa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Schefflera_macrocarpa"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Sclerolobium_paniculatum"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Sclerolobium_paniculatum"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Styrax_ferrugineus"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Styrax_ferrugineus"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Syagrus_comosa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Syagrus_comosa"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Syagrus_flexuosa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Syagrus_flexuosa"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Tabebuia_ochracea"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Tabebuia_ochracea"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Tocoyena_formosa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Tocoyena_formosa"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Vatairea_macrocarpa"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Vatairea_macrocarpa"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Vochysia_elliptica"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Vochysia_elliptica"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="Vochysia_thyrsoidea"/>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Vochysia_thyrsoidea"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="http://dbpedia.org/resource/Roupala_montana"/>
+        <NamedIndividual IRI="http://rdf.freebase.com/ns/m/0pl0_62"/>
+    </SameIndividual>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+        <NamedIndividual IRI="Guapira_noxia"/>
+        <NamedIndividual IRI="Pisonia_noxia"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+        <NamedIndividual IRI="Guapira_salicifolia"/>
+        <NamedIndividual IRI="Pisonia_graciliflora"/>
+    </ObjectPropertyAssertion>
+    <EquivalentObjectProperties>
+        <ObjectProperty IRI="isPartOf"/>
+        <ObjectProperty IRI="http://www.fao.org/aims/aos/cwr.owl#isPartOf"/>
+    </EquivalentObjectProperties>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="decreases"/>
+        <ObjectProperty IRI="affects"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="increases"/>
+        <ObjectProperty IRI="affects"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#mappingRelation"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="affects"/>
+        <ObjectProperty IRI="isAffectedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="decreases"/>
+        <ObjectProperty IRI="isDecreasedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasComponent"/>
+        <ObjectProperty IRI="isPartOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasComponent"/>
+        <ObjectProperty IRI="http://www.fao.org/aims/aos/cwr.owl#isPartOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasDistribution"/>
+        <ObjectProperty IRI="isHabitatOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasGrowth"/>
+        <ObjectProperty IRI="isGrowthOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasMortality"/>
+        <ObjectProperty IRI="isMortalityOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasNatality"/>
+        <ObjectProperty IRI="isNatalityOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasRecruitment"/>
+        <ObjectProperty IRI="isRecruitmentOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasSpecificName"/>
+        <ObjectProperty IRI="isSpecificNameOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="hasStatus"/>
+        <ObjectProperty IRI="isStatusOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="increases"/>
+        <ObjectProperty IRI="isIncreasedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="isCharacteristicOf"/>
+        <ObjectProperty IRI="isCharacterizedBy"/>
+    </InverseObjectProperties>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+    </SymmetricObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#mappingRelation"/>
+    </SymmetricObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+    </TransitiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="affects"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="decreases"/>
+        <Class IRI="Precipitation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasComponent"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasDistribution"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasGrowth"/>
+        <ObjectUnionOf>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasMortality"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasNatality"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasNumberOfIndividuals"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasRecruitment"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasSpecificName"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="hasStatus"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="increases"/>
+        <Class IRI="Precipitation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isAffectedBy"/>
+        <Class IRI="Environment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isCharacteristicOf"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isCharacterizedBy"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isDecreasedBy"/>
+        <Class IRI="GroundLayer"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isGrowthOf"/>
+        <Class IRI="GrowthRate"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isHabitatOf"/>
+        <Class IRI="GeographicalDistribution"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isIncreasedBy"/>
+        <Class IRI="WoodLayer"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isMortalityOf"/>
+        <Class IRI="Mortality"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isNatalityOf"/>
+        <Class IRI="Natality"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isPartOf"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isRecruitmentOf"/>
+        <Class IRI="Recruitment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isSpecificNameOf"/>
+        <Class IRI="SpecificName"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="isStatusOf"/>
+        <Class IRI="ConservationStatus"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.fao.org/aims/aos/cwr.owl#isPartOf"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#mappingRelation"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="affects"/>
+        <Class IRI="Environment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="decreases"/>
+        <Class IRI="GroundLayer"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasComponent"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasDistribution"/>
+        <Class IRI="GeographicalDistribution"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasGrowth"/>
+        <Class IRI="GrowthRate"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasMortality"/>
+        <Class IRI="Mortality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasNatality"/>
+        <Class IRI="Natality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasNumberOfIndividuals"/>
+        <Class IRI="NumberOfIndividuos"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasRecruitment"/>
+        <Class IRI="Recruitment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasSpecificName"/>
+        <Class IRI="SpecificName"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="hasStatus"/>
+        <Class IRI="ConservationStatus"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="increases"/>
+        <Class IRI="WoodLayer"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isAffectedBy"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isCharacteristicOf"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isCharacterizedBy"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#EcologicalPhenomena"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isDecreasedBy"/>
+        <Class IRI="Precipitation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isGrowthOf"/>
+        <ObjectUnionOf>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+            <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+        </ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isHabitatOf"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isIncreasedBy"/>
+        <Class IRI="Precipitation"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isMortalityOf"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isNatalityOf"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Population"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isPartOf"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isRecruitmentOf"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isSpecificNameOf"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="isStatusOf"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.fao.org/aims/aos/cwr.owl#isPartOf"/>
+        <Class IRI="http://www.fao.org/aims/aos/cwr.owl#Community"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#exactMatch"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.w3.org/2004/02/skos/core#mappingRelation"/>
+        <Class IRI="Species"/>
+    </ObjectPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.2.8) https://github.com/owlcs/owlapi -->
+

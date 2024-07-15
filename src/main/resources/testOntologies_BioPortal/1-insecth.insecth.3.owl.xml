@@ -1,0 +1,1518 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://neuromorpho.org/ontologies/insectH.owl"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://neuromorpho.org/ontologies/insectH.owl">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_112_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_135_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_58_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_96_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_35_1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_310"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_311"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_312"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_313"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_314"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_196_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_206_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_150_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_315"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_173_3"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_316"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_317"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_318"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_319"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_146_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_123_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_108_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_320"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_210_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_321"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_322"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_323"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_324"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_325"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_184_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_326"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_327"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_328"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_329"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_59_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_197_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_97_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_330"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_331"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_332"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_334"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_335"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_336"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_337"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_338"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_339"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_207_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_124_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_147_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_109_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_48_1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_340"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_341"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_51_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_211_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_342"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_343"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_344"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_345"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_346"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_347"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_348"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_185_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_349"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_133_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_118_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_360"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_350"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_351"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_352"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_353"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_354"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_355"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_356"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_204_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_357"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_358"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_194_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_171_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_194_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_167_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_121_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_49_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_49_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_106_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_129_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_370"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_371"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_361"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_362"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_363"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_364"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_365"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_90_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_366"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_367"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_368"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_369"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_216_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_182_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_157_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_134_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_119_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_38_1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_372"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_373"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_374"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_375"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_41_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_195_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_122_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_145_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_107_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_272"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_30_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_91_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_160_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_217_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_183_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_131_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_280"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_139_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_281"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_282"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_77_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_283"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_273"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_274"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_275"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_276"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_277"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_202_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_278"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_279"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_192_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_127_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_188_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_142_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_104_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_142_3"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_290"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_291"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_127_3"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_292"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_43_1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_293"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_294"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_284"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_285"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_286"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_92_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_287"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_288"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_289"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_214_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_180_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_17_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_132_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_155_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_32_1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_295"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_296"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_297"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_298"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_299"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_203_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_193_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_120_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_105_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_143_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_189_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_128_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_93_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_215_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_181_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_18_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_137_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_18_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_198_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_200_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_208_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_190_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_148_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_186_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_94_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_212_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_140_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_138_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_199_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_115_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_34_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_11_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_57_3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_201_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_130_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_191_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_209_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_126_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_187_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_46_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_23_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_95_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_213_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_300"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_301"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_303"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_304"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_305"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_306"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NMODB_141_2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_307"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_308"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NMOBr_309"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#NMOBr_273"/>
+        <Class IRI="#NMOBr_272"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_274"/>
+        <Class IRI="#NMOBr_273"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_275"/>
+        <Class IRI="#NMOBr_274"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_276"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_277"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_278"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_279"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_280"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_281"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_282"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_283"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_284"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_285"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_286"/>
+        <Class IRI="#NMOBr_285"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_287"/>
+        <Class IRI="#NMOBr_285"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_288"/>
+        <Class IRI="#NMOBr_285"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_289"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_290"/>
+        <Class IRI="#NMOBr_289"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_291"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_292"/>
+        <Class IRI="#NMOBr_291"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_293"/>
+        <Class IRI="#NMOBr_292"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_294"/>
+        <Class IRI="#NMOBr_292"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_295"/>
+        <Class IRI="#NMOBr_291"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_296"/>
+        <Class IRI="#NMOBr_291"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_297"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_298"/>
+        <Class IRI="#NMOBr_297"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_299"/>
+        <Class IRI="#NMOBr_298"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_300"/>
+        <Class IRI="#NMOBr_297"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_301"/>
+        <Class IRI="#NMOBr_300"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_303"/>
+        <Class IRI="#NMOBr_274"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_304"/>
+        <Class IRI="#NMOBr_303"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_305"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_306"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_307"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_308"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_309"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_310"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_311"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_312"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_313"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_314"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_315"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_316"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_317"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_318"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_319"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_320"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_321"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_322"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_323"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_324"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_325"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_326"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_327"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_328"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_329"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_330"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_331"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_332"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_334"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_335"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_336"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_337"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_338"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_339"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_340"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_341"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_342"/>
+        <Class IRI="#NMOBr_341"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_343"/>
+        <Class IRI="#NMOBr_342"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_344"/>
+        <Class IRI="#NMOBr_304"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_345"/>
+        <Class IRI="#NMOBr_344"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_346"/>
+        <Class IRI="#NMOBr_345"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_347"/>
+        <Class IRI="#NMOBr_274"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_348"/>
+        <Class IRI="#NMOBr_347"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_349"/>
+        <Class IRI="#NMOBr_274"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_350"/>
+        <Class IRI="#NMOBr_349"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_351"/>
+        <Class IRI="#NMOBr_349"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_352"/>
+        <Class IRI="#NMOBr_274"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_353"/>
+        <Class IRI="#NMOBr_352"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_354"/>
+        <Class IRI="#NMOBr_353"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_355"/>
+        <Class IRI="#NMOBr_273"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_356"/>
+        <Class IRI="#NMOBr_355"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_357"/>
+        <Class IRI="#NMOBr_272"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_358"/>
+        <Class IRI="#NMOBr_357"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_360"/>
+        <Class IRI="#NMOBr_358"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_361"/>
+        <Class IRI="#NMOBr_360"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_362"/>
+        <Class IRI="#NMOBr_361"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_363"/>
+        <Class IRI="#NMOBr_361"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_364"/>
+        <Class IRI="#NMOBr_357"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_365"/>
+        <Class IRI="#NMOBr_364"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_366"/>
+        <Class IRI="#NMOBr_275"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_366"/>
+        <Class IRI="#NMOBr_357"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_367"/>
+        <Class IRI="#NMOBr_366"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_368"/>
+        <Class IRI="#NMOBr_366"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_369"/>
+        <Class IRI="#NMOBr_366"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_370"/>
+        <Class IRI="#NMOBr_357"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_371"/>
+        <Class IRI="#NMOBr_370"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_372"/>
+        <Class IRI="#NMOBr_370"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_373"/>
+        <Class IRI="#NMOBr_370"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_374"/>
+        <Class IRI="#NMOBr_370"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NMOBr_375"/>
+        <Class IRI="#NMOBr_370"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_290"/>
+        <NamedIndividual IRI="#NMODB_104_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_281"/>
+        <NamedIndividual IRI="#NMODB_105_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_290"/>
+        <NamedIndividual IRI="#NMODB_106_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_283"/>
+        <NamedIndividual IRI="#NMODB_107_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_351"/>
+        <NamedIndividual IRI="#NMODB_108_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_279"/>
+        <NamedIndividual IRI="#NMODB_109_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_279"/>
+        <NamedIndividual IRI="#NMODB_112_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_282"/>
+        <NamedIndividual IRI="#NMODB_115_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_283"/>
+        <NamedIndividual IRI="#NMODB_118_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_276"/>
+        <NamedIndividual IRI="#NMODB_119_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_275"/>
+        <NamedIndividual IRI="#NMODB_11_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_278"/>
+        <NamedIndividual IRI="#NMODB_120_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_345"/>
+        <NamedIndividual IRI="#NMODB_121_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_278"/>
+        <NamedIndividual IRI="#NMODB_122_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_281"/>
+        <NamedIndividual IRI="#NMODB_123_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_296"/>
+        <NamedIndividual IRI="#NMODB_124_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_296"/>
+        <NamedIndividual IRI="#NMODB_126_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_350"/>
+        <NamedIndividual IRI="#NMODB_127_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_362"/>
+        <NamedIndividual IRI="#NMODB_127_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_353"/>
+        <NamedIndividual IRI="#NMODB_128_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_276"/>
+        <NamedIndividual IRI="#NMODB_129_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_353"/>
+        <NamedIndividual IRI="#NMODB_130_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_350"/>
+        <NamedIndividual IRI="#NMODB_131_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_345"/>
+        <NamedIndividual IRI="#NMODB_132_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_363"/>
+        <NamedIndividual IRI="#NMODB_133_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_282"/>
+        <NamedIndividual IRI="#NMODB_134_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_292"/>
+        <NamedIndividual IRI="#NMODB_135_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_351"/>
+        <NamedIndividual IRI="#NMODB_137_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_277"/>
+        <NamedIndividual IRI="#NMODB_138_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_292"/>
+        <NamedIndividual IRI="#NMODB_139_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_277"/>
+        <NamedIndividual IRI="#NMODB_140_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_295"/>
+        <NamedIndividual IRI="#NMODB_141_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_354"/>
+        <NamedIndividual IRI="#NMODB_142_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_343"/>
+        <NamedIndividual IRI="#NMODB_142_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_354"/>
+        <NamedIndividual IRI="#NMODB_143_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_280"/>
+        <NamedIndividual IRI="#NMODB_145_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_284"/>
+        <NamedIndividual IRI="#NMODB_145_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_348"/>
+        <NamedIndividual IRI="#NMODB_146_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_280"/>
+        <NamedIndividual IRI="#NMODB_147_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_284"/>
+        <NamedIndividual IRI="#NMODB_147_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_348"/>
+        <NamedIndividual IRI="#NMODB_148_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_364"/>
+        <NamedIndividual IRI="#NMODB_150_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_294"/>
+        <NamedIndividual IRI="#NMODB_155_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_294"/>
+        <NamedIndividual IRI="#NMODB_157_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_293"/>
+        <NamedIndividual IRI="#NMODB_160_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_343"/>
+        <NamedIndividual IRI="#NMODB_167_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_301"/>
+        <NamedIndividual IRI="#NMODB_171_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_293"/>
+        <NamedIndividual IRI="#NMODB_173_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_304"/>
+        <NamedIndividual IRI="#NMODB_17_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_365"/>
+        <NamedIndividual IRI="#NMODB_180_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_305"/>
+        <NamedIndividual IRI="#NMODB_181_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_306"/>
+        <NamedIndividual IRI="#NMODB_182_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_307"/>
+        <NamedIndividual IRI="#NMODB_183_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_308"/>
+        <NamedIndividual IRI="#NMODB_184_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_309"/>
+        <NamedIndividual IRI="#NMODB_185_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_310"/>
+        <NamedIndividual IRI="#NMODB_186_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_311"/>
+        <NamedIndividual IRI="#NMODB_187_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_313"/>
+        <NamedIndividual IRI="#NMODB_188_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_314"/>
+        <NamedIndividual IRI="#NMODB_189_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_357"/>
+        <NamedIndividual IRI="#NMODB_18_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_285"/>
+        <NamedIndividual IRI="#NMODB_18_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_315"/>
+        <NamedIndividual IRI="#NMODB_190_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_316"/>
+        <NamedIndividual IRI="#NMODB_191_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_317"/>
+        <NamedIndividual IRI="#NMODB_192_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_318"/>
+        <NamedIndividual IRI="#NMODB_193_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_319"/>
+        <NamedIndividual IRI="#NMODB_194_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_300"/>
+        <NamedIndividual IRI="#NMODB_194_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_321"/>
+        <NamedIndividual IRI="#NMODB_195_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_323"/>
+        <NamedIndividual IRI="#NMODB_196_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_324"/>
+        <NamedIndividual IRI="#NMODB_197_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_325"/>
+        <NamedIndividual IRI="#NMODB_198_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_326"/>
+        <NamedIndividual IRI="#NMODB_199_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_327"/>
+        <NamedIndividual IRI="#NMODB_200_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_328"/>
+        <NamedIndividual IRI="#NMODB_201_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_329"/>
+        <NamedIndividual IRI="#NMODB_202_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_330"/>
+        <NamedIndividual IRI="#NMODB_203_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_332"/>
+        <NamedIndividual IRI="#NMODB_204_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_334"/>
+        <NamedIndividual IRI="#NMODB_206_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_335"/>
+        <NamedIndividual IRI="#NMODB_207_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_336"/>
+        <NamedIndividual IRI="#NMODB_208_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_337"/>
+        <NamedIndividual IRI="#NMODB_209_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_338"/>
+        <NamedIndividual IRI="#NMODB_210_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_339"/>
+        <NamedIndividual IRI="#NMODB_211_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_340"/>
+        <NamedIndividual IRI="#NMODB_212_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_299"/>
+        <NamedIndividual IRI="#NMODB_213_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_312"/>
+        <NamedIndividual IRI="#NMODB_214_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_320"/>
+        <NamedIndividual IRI="#NMODB_215_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_322"/>
+        <NamedIndividual IRI="#NMODB_216_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_331"/>
+        <NamedIndividual IRI="#NMODB_217_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_298"/>
+        <NamedIndividual IRI="#NMODB_23_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_289"/>
+        <NamedIndividual IRI="#NMODB_30_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_349"/>
+        <NamedIndividual IRI="#NMODB_32_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_349"/>
+        <NamedIndividual IRI="#NMODB_34_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_297"/>
+        <NamedIndividual IRI="#NMODB_35_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_297"/>
+        <NamedIndividual IRI="#NMODB_38_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_289"/>
+        <NamedIndividual IRI="#NMODB_41_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_291"/>
+        <NamedIndividual IRI="#NMODB_43_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_291"/>
+        <NamedIndividual IRI="#NMODB_46_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_347"/>
+        <NamedIndividual IRI="#NMODB_48_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_347"/>
+        <NamedIndividual IRI="#NMODB_49_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_358"/>
+        <NamedIndividual IRI="#NMODB_49_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_297"/>
+        <NamedIndividual IRI="#NMODB_51_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_288"/>
+        <NamedIndividual IRI="#NMODB_57_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_287"/>
+        <NamedIndividual IRI="#NMODB_58_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_286"/>
+        <NamedIndividual IRI="#NMODB_59_3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_366"/>
+        <NamedIndividual IRI="#NMODB_77_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_375"/>
+        <NamedIndividual IRI="#NMODB_90_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_374"/>
+        <NamedIndividual IRI="#NMODB_91_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_373"/>
+        <NamedIndividual IRI="#NMODB_92_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_372"/>
+        <NamedIndividual IRI="#NMODB_93_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_371"/>
+        <NamedIndividual IRI="#NMODB_94_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_369"/>
+        <NamedIndividual IRI="#NMODB_95_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_368"/>
+        <NamedIndividual IRI="#NMODB_96_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#NMOBr_367"/>
+        <NamedIndividual IRI="#NMODB_97_2"/>
+    </ClassAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.2.8) https://github.com/owlcs/owlapi -->
+
